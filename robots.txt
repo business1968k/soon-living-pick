@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://business1968k.github.io/soon-living-pick/sitemap.xml

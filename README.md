@@ -1,58 +1,102 @@
-# 쑨의 리빙픽 — 정적 사이트
+# 쑨의 리빙픽 — 정적 사이트 (블로그형)
 
-리뷰 수천 건 훑어서 고른 리빙·가전 할인만 모아 보여주는 독립 정적 HTML/CSS/JS 페이지입니다.
+리뷰 수천 건 훑어서 고른 리빙·가전 할인을 소개하는 독립 정적 HTML/CSS/JS 사이트입니다.
+메인은 상품 카드 목록(필터·정렬), 각 카드는 **개별 블로그 글 페이지**로 이어집니다.
 빌드 도구 없이 `site/` 폴더를 그대로 올리면 됩니다.
 
 ## 구조
 
 ```
 site/
-├── index.html              # 페이지 본체 (상품 카드 6개 + 필터·정렬 + 상세 모달 + 푸터 고지)
+├── index.html              # 메인 (상품 카드 6개 + 카테고리 필터·정렬 + 푸터 고지)
+├── posts/                  # 개별 블로그 글 페이지 6편
+│   ├── hetras-diffuser.html      # 헤트라스 프리미엄 대용량 디퓨저 500ml×3
+│   ├── duplex-humidifier.html    # 듀플렉스 무드등 초음파 통세척 가습기 3.5L
+│   ├── jmw-dryer.html            # JMW M5001A PLUS PRO 헤어 드라이기
+│   ├── stena-airfryer.html       # STENA 올스텐 오븐에어프라이어 22L
+│   ├── hanil-heating-mat.html    # 한일의료기 탄소매트 바람개비 싱글
+│   └── vivre-vacuum.html         # 비브르 무선 청소기 V50
 ├── assets/
-│   ├── style.css           # 디자인 (모바일 1열 → 620px↑ 2열 → 1080px↑ 3열, 모달 포함)
-│   ├── app.js              # 카테고리 필터 · 정렬(추천순/할인율순) · 상세 모달
+│   ├── style.css           # 메인 + 글 페이지 디자인 (모바일 우선 반응형)
+│   ├── app.js              # 메인 카테고리 필터 · 정렬(추천순/할인율순)
 │   ├── fonts/PretendardVariable.woff2
-│   ├── humidifier.jpg      # 듀플렉스 가습기 (downloads/post-images/img1.jpg)
-│   ├── dryer.jpg           # JMW 드라이기 (downloads/post3-images/img3.jpg)
-│   ├── heating-mat.jpg     # 한일의료기 탄소매트 (downloads/post2-images/img1.jpg)
-│   ├── vacuum.jpg          # 비브르 무선 청소기 V50 (downloads/post4-images/img1.jpg)
-│   ├── airfryer.jpg        # STENA 에어프라이어 (downloads/post5-images/img1.jpg)
-│   └── diffuser.jpg        # 헤트라스 디퓨저 (downloads/post6-images/img1.jpg)
+│   ├── humidifier.jpg      # 카드 썸네일 (downloads/post-images/img1.jpg)
+│   ├── dryer.jpg           # (downloads/post3-images/img3.jpg)
+│   ├── heating-mat.jpg     # (downloads/post2-images/img1.jpg)
+│   ├── vacuum.jpg          # (downloads/post4-images/img1.jpg)
+│   ├── airfryer.jpg        # (downloads/post5-images/img1.jpg)
+│   ├── diffuser.jpg        # (downloads/post6-images/img1.jpg)
+│   └── posts/{slug}/       # 글 페이지용 사진 (1200×1200, img1.jpg~)
+├── robots.txt              # 크롤링 허용 + sitemap 위치
+├── sitemap.xml             # 메인 + 글 6편 URL
 └── README.md
 ```
 
+## 글 페이지 구성
+
+각 `posts/{slug}.html`은 같은 순서를 따릅니다.
+
+1. 상단 내비게이션 `← 쑨의 리빙픽 전체 보기`
+2. 카테고리 태그 · 제목 · 평점·리뷰·배송 요약
+3. 30px급 공감 훅 2줄
+4. 제품 사진 5~6장 + 사진마다 짧은 설득 카피(포인트 한 줄 + 본문 1~2줄)
+5. 한 줄 정리(✅ 3개) + 솔직 체크
+6. 맨 아래 오늘(2026-12-18) 기준 가격·쿠폰·배송 + `최저가 보기 ↗` 제휴 링크 **1개**
+7. 대가성 고지
+8. `다른 추천 글` (나머지 5개 상품으로 이동)
+
+SEO용으로 페이지마다 `<title>`, `<meta name="description">`, `canonical`, `og:title`,
+`og:description`, `og:image`, `twitter:card`, `Article` JSON-LD를 넣었습니다.
+`og:image`는 `https://business1968k.github.io/soon-living-pick/assets/posts/{slug}/img1.jpg` 절대 URL입니다.
+
 ## 상품 추가·수정하는 법
 
-`index.html`의 `<article class="card" ...>` 하나가 상품 카드 하나입니다.
+### 메인 카드 (`index.html`)
+
+`<article class="card" ...>` 하나가 상품 카드 하나입니다.
 
 - `data-id`: 상품 식별용 값
 - `data-category`: `season`(계절가전) / `clean`(생활·청소가전) / `kitchen`(주방가전) / `beauty`(뷰티가전) / `living`(생활용품)
 - `data-discount`: 할인율 숫자 (할인율순 정렬에 사용)
 - `data-score`: 추천순 점수 = `평점 × ln(리뷰 수)` (리뷰가 많을수록 가중치, 평점이 낮으면 밀림)
-- 배지(`.badge`), 가격(`.price`, `.original`, `.discount`), 쿠폰 문구(`.coupon`),
-  한 줄 추천(`.point`), 링크 두 개(`.btn-detail` = 상세 모달, `.btn-buy` = naver.me 제휴 링크)
-- 카드 안의 `<template class="card-detail">`에 상세 모달에 들어갈 내용을 넣습니다:
-  `ul.detail-points`(핵심 장점 3가지) · `p.detail-honest`(솔직 체크) · `p.detail-ship`(배송 안내).
-  모달의 가격·쿠폰·제품명·이미지·제휴 링크는 카드의 DOM에서 자동으로 가져옵니다.
-- 사진은 `assets/`에 1:1 정사각형(1200×1200 권장)으로 넣고 `src`만 바꾸면 됩니다.
-- 필터 버튼에 새 카테고리를 추가하려면 `.chip` 버튼 하나를 추가하고 `data-filter`를 맞춰 주세요.
-- 결과 개수(예: "6개 상품")는 JS가 자동으로 다시 셉니다.
+- 카드 이미지(`a.card-media`), 제목(`.card-title a`), `자세히 보기` 버튼(`a.btn-detail`)이 모두
+  `./posts/{slug}.html`로 연결됩니다.
+- `최저가 보기`(`a.btn-buy`)만 `naver.me` 제휴 링크입니다.
+- 새 상품을 추가하면 `posts/{slug}.html`을 만들고, 그 페이지의 `다른 추천 글` 목록에도 추가하세요.
+
+### 글 페이지 (`posts/{slug}.html`)
+
+- 사진은 `assets/posts/{slug}/img1.jpg`부터 1200×1200로 넣고 `<img src="../assets/posts/{slug}/imgN.jpg">`로 연결합니다.
+- 가격·쿠폰은 `post-buy` 블록에서 고칩니다. 쿠폰이 없으면 `<p class="post-nocoupon">현재 별도 쿠폰 없음</p>`,
+  있으면 `<p class="coupon">...</p>`를 씁니다.
+- 제휴 링크는 `a.buy-cta` 한 곳에만 넣습니다.
 
 ## 지금 들어 있는 값 (2026-12-18 확인 기준)
 
-| 상품 | 카테고리 | 정가 → 할인가 | 할인율 | 쿠폰 | 리뷰·평점 |
-|---|---|---|---|---|---|
-| 헤트라스 프리미엄 대용량 디퓨저 500ml×3 선물세트 | 생활용품 | 52,500 → 25,800원 | 50% | — (배송비 3,000원, 6만 원 이상 무료) | 84,242 · 4.79 |
-| 듀플렉스 무드등 초음파 통세척 가습기 3.5L DP-G50UH | 계절가전 | 36,900 → 23,800원 | 35% | — | 23,117 · 4.81 |
-| JMW M5001A PLUS PRO 헤어 드라이기 | 뷰티가전 | 130,000 → 85,000원 | 34% | 알림받기 쿠폰 시 66,000원 · 12/25까지 | 17,044 · 4.88 |
-| STENA 올스텐 오븐에어프라이어 대용량 22L | 주방가전 | 398,000 → 298,000원 | 25% | — | 6,349 · 4.83 |
-| 한일의료기 탄소매트 바람개비 싱글 | 계절가전 | 190,000 → 109,000원 | 42% | — | 5,296 · 4.82 |
-| 비브르 무선 청소기 V50 | 생활·청소가전 | 299,000 → 168,000원 | 43% | — | 2,977 · 4.85 |
+| 상품 | 글 페이지 | 카테고리 | 정가 → 할인가 | 할인율 | 쿠폰 | 리뷰·평점 |
+|---|---|---|---|---|---|---|
+| 헤트라스 프리미엄 대용량 디퓨저 500ml×3 선물세트 | `posts/hetras-diffuser.html` | 생활용품 | 52,500 → 25,800원 | 50% | 없음 (배송비 3,000원, 6만 원 이상 무료) | 84,242 · 4.79 |
+| 듀플렉스 무드등 초음파 통세척 가습기 3.5L DP-G50UH | `posts/duplex-humidifier.html` | 계절가전 | 36,900 → 23,800원 | 35% | 없음 | 23,117 · 4.81 |
+| JMW M5001A PLUS PRO 헤어 드라이기 | `posts/jmw-dryer.html` | 뷰티가전 | 130,000 → 85,000원 | 34% | 알림받기 쿠폰 시 66,000원 · 12/25까지 | 17,044 · 4.88 |
+| STENA 올스텐 오븐에어프라이어 대용량 22L | `posts/stena-airfryer.html` | 주방가전 | 398,000 → 298,000원 | 25% | 없음 | 6,349 · 4.83 |
+| 한일의료기 탄소매트 바람개비 싱글 | `posts/hanil-heating-mat.html` | 계절가전 | 190,000 → 109,000원 | 42% | 없음 | 5,296 · 4.82 |
+| 비브르 무선 청소기 V50 | `posts/vivre-vacuum.html` | 생활·청소가전 | 299,000 → 168,000원 | 43% | 없음 | 2,977 · 4.85 |
 
 추천순 점수(평점 × ln 리뷰 수): 디퓨저 54.33 → 가습기 48.33 → 드라이기 47.55 → 에어프라이어 42.29 → 탄소매트 41.33 → 청소기 38.79.
 
-가격·쿠폰은 확인 시점 값입니다. 쿠폰 기한이 지나면 `index.html`의 해당 문구와
-푸터의 기준일("가격·쿠폰은 2026년 12월 18일 기준 확인값이에요")을 함께 고쳐 주세요.
+가격·쿠폰은 확인 시점 값입니다. 쿠폰 기한이 지나면 `index.html` 카드·각 글 페이지 `post-buy` 블록·푸터의
+기준일("가격·쿠폰은 2026년 12월 18일 기준 확인값이에요")을 함께 고쳐 주세요.
+
+## 제휴 링크
+
+| 상품 | 제휴 링크 |
+|---|---|
+| 헤트라스 디퓨저 | https://naver.me/5o03grfz |
+| 듀플렉스 가습기 | https://naver.me/5t7wdmsJ |
+| JMW 드라이기 | https://naver.me/GsBNhMXv |
+| STENA 에어프라이어 | https://naver.me/G5kVGKq8 |
+| 한일의료기 탄소매트 | https://naver.me/FvT6PIOF |
+| 비브르 청소기 V50 | https://naver.me/G5kV9BY2 |
 
 ## 올리는 법
 

@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>쑨의 리빙픽 — 리뷰 수천 건 훑어서 고른 리빙·가전 할인</title>
+  <meta name="description" content="리뷰 수천 건 훑어서 진짜 괜찮은 리빙·가전 할인만 모았어요. 쑨의 리빙기록에서 소개한 상품의 할인가와 리뷰를 한눈에.">
+  <meta name="theme-color" content="#FBF6EE">
+  <meta property="og:title" content="쑨의 리빙픽">
+  <meta property="og:description" content="리뷰 수천 건 훑어서 진짜 괜찮은 할인만 모아요">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23FBF6EE'/%3E%3Cpath d='M5 15.2 16 6l11 9.2v9.3a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z' fill='%23E8432E'/%3E%3Cpath d='M16 21.9c-2.7-2.5-4.5-4.2-4.5-6.2a2.7 2.7 0 0 1 4.5-2 2.7 2.7 0 0 1 4.5 2c0 2-1.8 3.7-4.5 6.2z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <h1 class="sr-only">쑨의 리빙픽 — 리뷰 수천 건 훑어서 고른 리빙·가전 할인</h1>
+
+  <header class="site-header">
+    <div class="wrap">
+      <div class="header-inner">
+        <div class="brand-block">
+          <a class="brand" href="./" aria-label="쑨의 리빙픽 홈">
+            <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+              <path d="M4.5 18.6 20 5.5l15.5 13.1v13.2a3 3 0 0 1-3 3h-25a3 3 0 0 1-3-3z" fill="#E8432E"/>
+              <path d="M20 28.4c-3.9-3.5-6.4-6-6.4-8.9a3.8 3.8 0 0 1 6.4-2.8 3.8 3.8 0 0 1 6.4 2.8c0 2.9-2.5 5.4-6.4 8.9z" fill="#FFF8F2"/>
+            </svg>
+            <span class="brand-name">쑨의 <em>리빙픽</em></span>
+          </a>
+          <p class="tagline">리뷰 수천 건 훑어서 <strong>진짜 괜찮은 할인</strong>만 모아요</p>
+        </div>
+        <a class="blog-link" href="https://blog.naver.com/soonjincompany" target="_blank" rel="noopener">
+          <span class="naver-dot" aria-hidden="true"></span>
+          <span>네이버 블로그</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>
+        </a>
+      </div>
+
+      <div class="toolbar">
+        <div class="toolbar-inner">
+          <div class="filters" role="group" aria-label="카테고리 필터">
+            <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">전체</button>
+            <button type="button" class="chip" data-filter="season" aria-pressed="false">계절가전</button>
+            <button type="button" class="chip" data-filter="clean" aria-pressed="false">생활·청소가전</button>
+            <button type="button" class="chip" data-filter="beauty" aria-pressed="false">뷰티가전</button>
+          </div>
+          <div class="tools">
+            <p class="result-count" id="resultCount" aria-live="polite">4개 상품</p>
+            <div class="sorts" role="group" aria-label="정렬">
+              <button type="button" class="sort-btn is-active" data-sort="pick" aria-pressed="true" title="평점과 리뷰 수를 함께 본 추천 순서">추천순</button>
+              <button type="button" class="sort-btn" data-sort="discount" aria-pressed="false" title="할인율이 높은 순">할인율순</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="catalog wrap" aria-labelledby="catalogTitle">
+    <h2 class="sr-only" id="catalogTitle">할인 상품 목록</h2>
+
+    <div class="grid" id="grid">
+
+      <!-- 1. 듀플렉스 가습기 · 35% · 추천점수 4.81 × ln(23,016) = 48.31 -->
+      <article class="card" data-category="season" data-discount="35" data-score="48.31">
+        <div class="card-media">
+          <img src="assets/humidifier.jpg" alt="듀플렉스 무드등 초음파 통세척 가습기 3.5L DP-G50UH" width="1200" height="1200">
+          <span class="badge">35% OFF</span>
+          <span class="cat-tag">계절가전</span>
+        </div>
+        <div class="card-body">
+          <p class="meta">
+            <span class="rating">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.86 5.8 6.4.93-4.63 4.51 1.09 6.37L12 17.2l-5.72 3.01 1.09-6.37L2.74 9.33l6.4-.93z"/></svg>
+              <span>4.81</span>
+            </span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span>리뷰 23,016</span>
+          </p>
+          <h2 class="card-title">듀플렉스 무드등 초음파 통세척 가습기 3.5L <span class="model">DP-G50UH</span></h2>
+          <p class="point">물 넣는 곳까지 손이 다 닿는 통세척 대용량 가습기</p>
+          <div class="price-block">
+            <div class="price-row">
+              <span class="discount">35%</span>
+              <span class="price">23,800<small>원</small></span>
+              <del class="original">36,900원</del>
+            </div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-review" href="https://blog.naver.com/soonjincompany/224519409496" target="_blank" rel="noopener">리뷰 보기</a>
+            <a class="btn btn-buy" href="https://naver.me/5t7wdmsJ" target="_blank" rel="noopener">최저가 보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. JMW 드라이기 · 34% · 추천점수 4.88 × ln(16,971) = 47.53 -->
+      <article class="card" data-category="beauty" data-discount="34" data-score="47.53">
+        <div class="card-media">
+          <img src="assets/dryer.jpg" alt="JMW M5001A PLUS PRO 고성능 터보 항공모터 헤어 드라이기" width="1200" height="1200">
+          <span class="badge">34% OFF</span>
+          <span class="cat-tag">뷰티가전</span>
+        </div>
+        <div class="card-body">
+          <p class="meta">
+            <span class="rating">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.86 5.8 6.4.93-4.63 4.51 1.09 6.37L12 17.2l-5.72 3.01 1.09-6.37L2.74 9.33l6.4-.93z"/></svg>
+              <span>4.88</span>
+            </span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span>리뷰 16,971</span>
+          </p>
+          <h2 class="card-title">JMW M5001A PLUS PRO 고성능 터보 항공모터 헤어 드라이기</h2>
+          <p class="point">아침마다 머리 말리는 시간 절반, 420g 가벼운 항공모터</p>
+          <div class="price-block">
+            <div class="price-row">
+              <span class="discount">34%</span>
+              <span class="price">85,000<small>원</small></span>
+              <del class="original">130,000원</del>
+            </div>
+            <p class="coupon">쿠폰 시 최대 61,000원 · 12/25까지</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-review" href="https://blog.naver.com/soonjincompany/224519580251" target="_blank" rel="noopener">리뷰 보기</a>
+            <a class="btn btn-buy" href="https://naver.me/GsBNhMXv" target="_blank" rel="noopener">최저가 보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2. 한일의료기 탄소매트 · 42% · 추천점수 4.82 × ln(5,279) = 41.31 -->
+      <article class="card" data-category="season" data-discount="42" data-score="41.31">
+        <div class="card-media">
+          <img src="assets/heating-mat.jpg" alt="한일의료기 탄소매트 바람개비 싱글" width="1200" height="1200">
+          <span class="badge">42% OFF</span>
+          <span class="cat-tag">계절가전</span>
+        </div>
+        <div class="card-body">
+          <p class="meta">
+            <span class="rating">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.86 5.8 6.4.93-4.63 4.51 1.09 6.37L12 17.2l-5.72 3.01 1.09-6.37L2.74 9.33l6.4-.93z"/></svg>
+              <span>4.82</span>
+            </span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span>리뷰 5,279</span>
+          </p>
+          <h2 class="card-title">한일의료기 탄소매트 바람개비 싱글</h2>
+          <p class="point">난방비 아끼시는 부모님 댁 겨울 잠자리 선물</p>
+          <div class="price-block">
+            <div class="price-row">
+              <span class="discount">42%</span>
+              <span class="price">109,000<small>원</small></span>
+              <del class="original">190,000원</del>
+            </div>
+            <p class="coupon">쿠폰 시 108,500원</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-review" href="https://blog.naver.com/soonjincompany/224519537366" target="_blank" rel="noopener">리뷰 보기</a>
+            <a class="btn btn-buy" href="https://naver.me/FvT6PIOF" target="_blank" rel="noopener">최저가 보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4. 비브르 무선 청소기 V50 · 43% · 추천점수 4.85 × ln(2,975) = 38.79 -->
+      <article class="card" data-category="clean" data-discount="43" data-score="38.79">
+        <div class="card-media">
+          <img src="assets/vacuum.jpg" alt="비브르 무선 청소기 V50 (VIVRE KOREA 공식)" width="1200" height="1200">
+          <span class="badge">43% OFF</span>
+          <span class="cat-tag">생활·청소가전</span>
+        </div>
+        <div class="card-body">
+          <p class="meta">
+            <span class="rating">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.86 5.8 6.4.93-4.63 4.51 1.09 6.37L12 17.2l-5.72 3.01 1.09-6.37L2.74 9.33l6.4-.93z"/></svg>
+              <span>4.85</span>
+            </span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span>리뷰 2,975</span>
+          </p>
+          <h2 class="card-title">비브르 무선 청소기 V50 <span class="model">(VIVRE KOREA 공식)</span></h2>
+          <p class="point">초록 LED 불빛으로 안 보이던 바닥 먼지까지 보면서 청소</p>
+          <div class="price-block">
+            <div class="price-row">
+              <span class="discount">43%</span>
+              <span class="price">168,000<small>원</small></span>
+              <del class="original">299,000원</del>
+            </div>
+            <p class="coupon">쿠폰 시 최대 165,000원 · 12/17까지</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-review" href="https://blog.naver.com/soonjincompany/224520279781" target="_blank" rel="noopener">리뷰 보기</a>
+            <a class="btn btn-buy" href="https://naver.me/G5kV9BY2" target="_blank" rel="noopener">최저가 보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="disclosure">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="9.5"/>
+          <path d="M12 11v5.5" stroke-linecap="round"/>
+          <circle cx="12" cy="7.6" r="1.2" fill="currentColor" stroke="none"/>
+        </svg>
+        <span>이 페이지에는 네이버 쇼핑 커넥트 제휴 링크가 포함되어 있으며, 구매 발생 시 일정액의 수수료를 제공받습니다.</span>
+      </p>
+      <p class="footer-note">가격·쿠폰은 2026년 12월 17일 기준 확인값이에요. 쿠폰 기한이 지나면 실제 판매가와 다를 수 있어요.</p>
+      <div class="footer-bottom">
+        <span>쑨의 리빙픽 — 네이버 블로그 「쑨의 리빙기록」에서 소개한 것 중 가격 좋은 것만 골라 담아요.</span>
+        <a href="https://blog.naver.com/soonjincompany" target="_blank" rel="noopener">쑨의 리빙기록 블로그 ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

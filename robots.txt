@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /soon-living-pick/ai-room/
 
 Sitemap: https://business1968k.github.io/soon-living-pick/sitemap.xml

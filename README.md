@@ -15,7 +15,8 @@ site/
 │   ├── jmw-dryer.html            # JMW M5001A PLUS PRO 헤어 드라이기
 │   ├── stena-airfryer.html       # STENA 올스텐 오븐에어프라이어 22L
 │   ├── hanil-heating-mat.html    # 한일의료기 탄소매트 바람개비 싱글
-│   └── vivre-vacuum.html         # 비브르 무선 청소기 V50
+│   ├── vivre-vacuum.html         # 비브르 무선 청소기 V50
+│   └── cuckoo-ecowell-cube.html  # 쿠쿠 건조분쇄형 에코웨일 큐브 2L 음식물처리기
 ├── assets/
 │   ├── style.css           # 메인 + 글 페이지 디자인 (모바일 우선 반응형)
 │   ├── app.js              # 메인 카테고리 필터 · 정렬(추천순/할인율순)
@@ -71,7 +72,7 @@ SEO용으로 페이지마다 `<title>`, `<meta name="description">`, `canonical`
   있으면 `<p class="coupon">...</p>`를 씁니다.
 - 제휴 링크는 `a.buy-cta` 한 곳에만 넣습니다.
 
-## 지금 들어 있는 값 (2026-12-18 확인 기준)
+## 지금 들어 있는 값 (2026-12-19 확인 기준)
 
 | 상품 | 글 페이지 | 카테고리 | 정가 → 할인가 | 할인율 | 쿠폰 | 리뷰·평점 |
 |---|---|---|---|---|---|---|
@@ -81,8 +82,9 @@ SEO용으로 페이지마다 `<title>`, `<meta name="description">`, `canonical`
 | STENA 올스텐 오븐에어프라이어 대용량 22L | `posts/stena-airfryer.html` | 주방가전 | 398,000 → 298,000원 | 25% | 없음 | 6,349 · 4.83 |
 | 한일의료기 탄소매트 바람개비 싱글 | `posts/hanil-heating-mat.html` | 계절가전 | 190,000 → 109,000원 | 42% | 없음 | 5,296 · 4.82 |
 | 비브르 무선 청소기 V50 | `posts/vivre-vacuum.html` | 생활·청소가전 | 299,000 → 168,000원 | 43% | 없음 | 2,977 · 4.85 |
+| 쿠쿠 건조분쇄형 에코웨일 큐브 2L 음식물처리기 CFD-FNL201DCGW | `posts/cuckoo-ecowell-cube.html` | 주방가전 | 699,000 → 419,000원 | 40% | 앱 첫 구매 10% 쿠폰 시 416,000원 · 12/19까지 | 11,012 · 4.83 |
 
-추천순 점수(평점 × ln 리뷰 수): 디퓨저 54.33 → 가습기 48.33 → 드라이기 47.55 → 에어프라이어 42.29 → 탄소매트 41.33 → 청소기 38.79.
+추천순 점수(평점 × ln 리뷰 수): 디퓨저 54.33 → 가습기 48.33 → 드라이기 47.55 → 음식물처리기 44.95 → 에어프라이어 42.29 → 탄소매트 41.33 → 청소기 38.79.
 
 가격·쿠폰은 확인 시점 값입니다. 쿠폰 기한이 지나면 `index.html` 카드·각 글 페이지 `post-buy` 블록·푸터의
 기준일("가격·쿠폰은 2026년 12월 18일 기준 확인값이에요")을 함께 고쳐 주세요.
@@ -97,6 +99,7 @@ SEO용으로 페이지마다 `<title>`, `<meta name="description">`, `canonical`
 | STENA 에어프라이어 | https://naver.me/G5kVGKq8 |
 | 한일의료기 탄소매트 | https://naver.me/FvT6PIOF |
 | 비브르 청소기 V50 | https://naver.me/G5kV9BY2 |
+| 쿠쿠 에코웨일 큐브 2L | https://naver.me/5jXyzKZo |
 
 ## 올리는 법
 

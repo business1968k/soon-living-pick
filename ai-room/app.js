@@ -1077,17 +1077,27 @@
   async function testConnection() {
     const url = $.cfgUrl.value.trim().replace(/\/+$/, '');
     const key = $.cfgKey.value.trim();
+    const room = ($.cfgRoom.value.trim() || 'main');
     if (!url || !key) { setTestResult('Supabase URL과 Anon Key를 입력해 주세요.', 'warn'); return; }
     if (!/^https?:\/\//i.test(url)) { setTestResult('URL은 https:// 로 시작해야 해요.', 'warn'); return; }
     setTestResult('연결 확인 중…', '');
     $.testConnBtn.disabled = true;
     try {
-      const res = await fetch(url + '/rest/v1/', {
-        method: 'GET',
-        headers: { apikey: key, Authorization: 'Bearer ' + key, Accept: 'application/json' },
+      // Publishable/anon 키는 /rest/v1/ 루트 대신 RPC로 확인한다 (빈 비번은 invalid_passcode로 거절 = 연결·키·함수 정상)
+      const res = await fetch(url + '/rest/v1/rpc/join_room', {
+        method: 'POST',
+        headers: { apikey: key, Authorization: 'Bearer ' + key, 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({ p_room_id: room, p_passcode: '' }),
       });
-      if (res.ok) setTestResult('✅ Supabase 응답 OK (HTTP ' + res.status + ') — 이제 저장하고 SQL 세팅을 확인하세요.', 'ok');
-      else if (res.status === 401) setTestResult('❌ Anon Key가 거부됐어요 (401). 키를 다시 복사해 주세요.', 'err');
+      if (res.ok) {
+        let data = null;
+        try { data = await res.json(); } catch (_) { data = null; }
+        if (data && data.ok === false && data.error === 'invalid_passcode') {
+          setTestResult('✅ Supabase 응답 OK — 저장하고 방 비밀번호로 입장하세요.', 'ok');
+        } else {
+          setTestResult('⚠️ 응답은 왔지만 예상과 달라요 — SQL 세팅(supabase-setup.sql)을 확인해 주세요.', 'warn');
+        }
+      } else if (res.status === 401) setTestResult('❌ Anon Key가 거부됐어요 (401). 키를 다시 복사해 주세요.', 'err');
       else setTestResult('⚠️ 응답 HTTP ' + res.status + ' — URL을 확인해 주세요.', 'warn');
     } catch (err) {
       setTestResult('❌ 연결 실패: ' + (err.message || '네트워크 오류'), 'err');

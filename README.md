@@ -8,8 +8,8 @@
 
 ```
 site/
-├── index.html              # 메인 (상품 카드 8개 + 카테고리 필터·정렬 + 푸터 고지)
-├── posts/                  # 개별 블로그 글 페이지 8편
+├── index.html              # 메인 (상품 카드 9개 + 카테고리 필터·정렬 + 푸터 고지)
+├── posts/                  # 개별 블로그 글 페이지 9편
 │   ├── hetras-diffuser.html      # 헤트라스 프리미엄 대용량 디퓨저 500ml×3
 │   ├── duplex-humidifier.html    # 듀플렉스 무드등 초음파 통세척 가습기 3.5L
 │   ├── jmw-dryer.html            # JMW M5001A PLUS PRO 헤어 드라이기
@@ -17,7 +17,8 @@ site/
 │   ├── hanil-heating-mat.html    # 한일의료기 탄소매트 바람개비 싱글
 │   ├── vivre-vacuum.html         # 비브르 무선 청소기 V50
 │   ├── cuckoo-ecowell-cube.html  # 쿠쿠 건조분쇄형 에코웨일 큐브 2L 음식물처리기
-│   └── cuckoo-gourmet-cube.html  # 쿠쿠 미식 컬렉션 고메큐브 미니 김치냉장고 41L
+│   ├── cuckoo-gourmet-cube.html  # 쿠쿠 미식 컬렉션 고메큐브 미니 김치냉장고 41L
+│   └── minix-mini-dryer.html     # 미닉스 미니건조기 3.5kg PRO+
 ├── assets/
 │   ├── style.css           # 메인 + 글 페이지 디자인 (모바일 우선 반응형)
 │   ├── app.js              # 메인 카테고리 필터 · 정렬(추천순/할인율순)
@@ -30,9 +31,10 @@ site/
 │   ├── diffuser.jpg        # (downloads/post6-images/img1.jpg)
 │   ├── cuckoo-ecowell-cube.jpg # (downloads/post7-images/main.png 크롭)
 │   ├── cuckoo-gourmet-cube.jpg # (downloads/post8-images/g1.jpg)
+│   ├── minix-mini-dryer.jpg # (downloads/post9-images/g01.jpg)
 │   └── posts/{slug}/       # 글 페이지용 사진 (1200×1200, img1.jpg~)
 ├── robots.txt              # 크롤링 허용 + sitemap 위치
-├── sitemap.xml             # 메인 + 글 8편 URL
+├── sitemap.xml             # 메인 + 글 9편 URL
 └── README.md
 ```
 
@@ -87,8 +89,9 @@ SEO용으로 페이지마다 `<title>`, `<meta name="description">`, `canonical`
 | 비브르 무선 청소기 V50 | `posts/vivre-vacuum.html` | 생활·청소가전 | 299,000 → 168,000원 | 43% | 없음 | 2,977 · 4.85 |
 | 쿠쿠 건조분쇄형 에코웨일 큐브 2L 음식물처리기 CFD-FNL201DCGW | `posts/cuckoo-ecowell-cube.html` | 주방가전 | 699,000 → 419,000원 | 40% | 없음 (앱 첫 구매 쿠폰 12/19 종료) | 11,012 · 4.83 |
 | 쿠쿠 미식 컬렉션 고메큐브 미니 김치냉장고 41L 노블화이트 CKR-CNLL520NW | `posts/cuckoo-gourmet-cube.html` | 주방가전 | 549,000 → 359,000원 | 34% | 앱 전용 선착순 시크릿 10% 쿠폰 시 323,100원 · 12/20까지 | 1,555 · 4.86 |
+| 미닉스 미니건조기 3.5kg PRO+ (그레이지) | `posts/minix-mini-dryer.html` | 생활·청소가전 | 519,000 → 339,000원 | 34% | 알림받기 10% 쿠폰(최대 1만원) 시 329,000원 · N+ 멤버십 7% 선착순 쿠폰 시 299,000원(상세페이지 기준) · 앱 첫 구매 10%(최대 3,000원 · 오늘까지) | 3,774 · 4.85 |
 
-추천순 점수(평점 × ln 리뷰 수): 디퓨저 54.33 → 가습기 48.33 → 드라이기 47.55 → 음식물처리기 44.95 → 에어프라이어 42.29 → 탄소매트 41.33 → 청소기 38.79 → 김치냉장고 35.72.
+추천순 점수(평점 × ln 리뷰 수): 디퓨저 54.33 → 가습기 48.33 → 드라이기 47.55 → 음식물처리기 44.95 → 에어프라이어 42.29 → 탄소매트 41.33 → 미니건조기 39.94 → 청소기 38.79 → 김치냉장고 35.72.
 
 가격·쿠폰은 확인 시점 값입니다. 쿠폰 기한이 지나면 `index.html` 카드·각 글 페이지 `post-buy` 블록·푸터의
 기준일("가격·쿠폰은 2026년 12월 18일 기준 확인값이에요")을 함께 고쳐 주세요.
@@ -105,6 +108,7 @@ SEO용으로 페이지마다 `<title>`, `<meta name="description">`, `canonical`
 | 비브르 청소기 V50 | https://naver.me/G5kV9BY2 |
 | 쿠쿠 에코웨일 큐브 2L | https://naver.me/5jXyzKZo |
 | 쿠쿠 고메큐브 미니 김치냉장고 41L | https://naver.me/FAAKrJCi |
+| 미닉스 미니건조기 3.5kg PRO+ | https://naver.me/5FDAhxyc |
 
 ## 올리는 법
 

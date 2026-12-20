@@ -58,7 +58,7 @@
             <button type="button" class="chip" data-filter="living" aria-pressed="false">생활용품</button>
           </div>
           <div class="tools">
-            <p class="result-count" id="resultCount" aria-live="polite">9개 상품</p>
+            <p class="result-count" id="resultCount" aria-live="polite">10개 상품</p>
             <div class="sorts" role="group" aria-label="정렬">
               <button type="button" class="sort-btn is-active" data-sort="pick" aria-pressed="true" title="평점과 리뷰 수를 함께 본 추천 순서">추천순</button>
               <button type="button" class="sort-btn" data-sort="discount" aria-pressed="false" title="할인율이 높은 순">할인율순</button>
@@ -73,6 +73,42 @@
     <h2 class="sr-only" id="catalogTitle">할인 상품 목록</h2>
 
     <div class="grid" id="grid">
+
+      <!-- 끌리젠 핸디형 스팀다리미 · 24% · 추천점수 4.74 × ln(16,526) = 46.04 -->
+      <article class="card" data-id="kklizen-steam-iron" data-category="living" data-discount="24" data-score="46.04">
+        <a class="card-media" href="./posts/kklizen-steam-iron.html" aria-label="끌리젠 스팀 다리미 핸디형 핸드 미니 휴대용 여행용 가정용 — 글 보기">
+          <img src="assets/kklizen-steam-iron.jpg" alt="끌리젠 핸디형 스팀다리미" width="1200" height="1200">
+          <span class="badge">24% OFF</span>
+          <span class="cat-tag">생활용품</span>
+          <span class="media-cta" aria-hidden="true">글 보기 →</span>
+        </a>
+        <div class="card-body">
+          <p class="meta">
+            <span class="rating">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.86 5.8 6.4.93-4.63 4.51 1.09 6.37L12 17.2l-5.72 3.01 1.09-6.37L2.74 9.33l6.4-.93z"/></svg>
+              <span>4.74</span>
+            </span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span>리뷰 16,526</span>
+          </p>
+          <h2 class="card-title"><a href="./posts/kklizen-steam-iron.html">끌리젠 핸디형 스팀다리미 <span class="model">klz-si01</span></a></h2>
+          <p class="point">10초 예열·3단계 스팀·170ml 물통 — 접이식 핸디형 스팀다리미</p>
+          <div class="price-block">
+            <div class="price-row">
+              <span class="discount">24%</span>
+              <span class="price">74,800<small>원</small></span>
+              <del class="original">99,000원</del>
+            </div>
+            <p class="coupon">알림받기 300원 쿠폰 · 앱 첫 구매 10% 쿠폰(최대 3,000원 · 오늘까지)</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-detail" href="./posts/kklizen-steam-iron.html">자세히 보기</a>
+            <a class="btn btn-buy" href="https://naver.me/5FDAhRIB" target="_blank" rel="noopener" onclick="gtag('event','buy_click',{product:'kklizen-steam-iron',link_url:this.href});">최저가 보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
 
       <!-- 미닉스 미니건조기 3.5kg PRO+ · 34% · 추천점수 4.85 × ln(3,774) = 39.94 -->
       <article class="card" data-id="minix-mini-dryer" data-category="clean" data-discount="34" data-score="39.94">

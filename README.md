@@ -8,8 +8,8 @@
 
 ```
 site/
-├── index.html              # 메인 (상품 카드 11개 + 카테고리 필터·정렬 + 푸터 고지)
-├── posts/                  # 개별 블로그 글 페이지 11편
+├── index.html              # 메인 (상품 카드 12개 + 카테고리 필터·정렬 + 푸터 고지)
+├── posts/                  # 개별 블로그 글 페이지 12편
 │   ├── hetras-diffuser.html      # 헤트라스 프리미엄 대용량 디퓨저 500ml×3
 │   ├── duplex-humidifier.html    # 듀플렉스 무드등 초음파 통세척 가습기 3.5L
 │   ├── jmw-dryer.html            # JMW M5001A PLUS PRO 헤어 드라이기
@@ -20,7 +20,8 @@ site/
 │   ├── cuckoo-gourmet-cube.html  # 쿠쿠 미식 컬렉션 고메큐브 미니 김치냉장고 41L
 │   ├── minix-mini-dryer.html     # 미닉스 미니건조기 3.5kg PRO+
 │   ├── kklizen-steam-iron.html   # 끌리젠 핸디형 스팀다리미
-│   └── haan-bedding-cleaner.html # 한경희 UV 침구청소기 HEVS-D100
+│   ├── haan-bedding-cleaner.html # 한경희 UV 침구청소기 HEVS-D100
+│   └── shokz-openrun-pro-2.html  # 샥즈 오픈런 프로 2 (링크프라이스)
 ├── assets/
 │   ├── style.css           # 메인 + 글 페이지 디자인 (모바일 우선 반응형)
 │   ├── app.js              # 메인 카테고리 필터 · 정렬(추천순/할인율순)
@@ -36,9 +37,10 @@ site/
 │   ├── minix-mini-dryer.jpg # (downloads/post9-images/g01.jpg)
 │   ├── kklizen-steam-iron.jpg # (downloads/post10-images/g01.jpg)
 │   ├── haan-bedding-cleaner.jpg # (downloads/post11-images/g01.png → 1200×1200)
+│   ├── shokz-openrun-pro-2.jpg # (downloads/post12-images/OPENRUN_PRO_2_BK → 1200×1200)
 │   └── posts/{slug}/       # 글 페이지용 사진 (1200×1200, img1.jpg~)
 ├── robots.txt              # 크롤링 허용 + sitemap 위치
-├── sitemap.xml             # 메인 + 글 11편 URL
+├── sitemap.xml             # 메인 + 글 12편 URL
 └── README.md
 ```
 
@@ -66,7 +68,7 @@ SEO용으로 페이지마다 `<title>`, `<meta name="description">`, `canonical`
 `<article class="card" ...>` 하나가 상품 카드 하나입니다.
 
 - `data-id`: 상품 식별용 값
-- `data-category`: `season`(계절가전) / `clean`(생활·청소가전) / `kitchen`(주방가전) / `beauty`(뷰티가전) / `living`(생활용품)
+- `data-category`: `season`(계절가전) / `clean`(생활·청소가전) / `kitchen`(주방가전) / `beauty`(뷰티가전) / `living`(생활용품) / `digital`(디지털)
 - `data-discount`: 할인율 숫자 (할인율순 정렬에 사용)
 - `data-score`: 추천순 점수 = `평점 × ln(리뷰 수)` (리뷰가 많을수록 가중치, 평점이 낮으면 밀림)
 - 카드 이미지(`a.card-media`), 제목(`.card-title a`), `자세히 보기` 버튼(`a.btn-detail`)이 모두
@@ -96,8 +98,9 @@ SEO용으로 페이지마다 `<title>`, `<meta name="description">`, `canonical`
 | 미닉스 미니건조기 3.5kg PRO+ (그레이지) | `posts/minix-mini-dryer.html` | 생활·청소가전 | 519,000 → 339,000원 | 34% | 알림받기 10% 쿠폰(최대 1만원) 시 329,000원 · N+ 멤버십 7% 선착순 쿠폰 시 299,000원(상세페이지 기준) · 앱 첫 구매 10%(최대 3,000원 · 오늘까지) | 3,774 · 4.85 |
 | 끌리젠 핸디형 스팀다리미 (klz-si01) | `posts/kklizen-steam-iron.html` | 생활용품 | 99,000 → 74,800원 | 24% | 알림받기 300원 쿠폰 · 앱 첫 구매 10%(최대 3,000원 · 오늘까지) · 2개 구매 시 5,000원 추가 할인 | 16,526 · 4.74 |
 | 한경희 UV 침구청소기 HEVS-D100 | `posts/haan-bedding-cleaner.html` | 생활·청소가전 | 189,000 → 99,000원 | 47% | 전 고객 10,000원 쿠폰(12/24 23:59까지) · 알림동의 1,000원 쿠폰 · 앱 첫 구매 10%(최대 3,000원 · 오늘까지) | 22,601 · 4.91 |
+| 샥즈 오픈런 프로 2 (링크프라이스) | `posts/shokz-openrun-pro-2.html` | 디지털 | 249,000원 (할인 없음) | 0% | 회원 한정 스트링 백(21,900원) 증정 · 2,490P 적립 · 12/24까지 연말 감사제(101~400번째 구매 회원) | 4,439 · 4.9 |
 
-추천순 점수(평점 × ln 리뷰 수): 디퓨저 54.33 → 한경희 침구청소기 49.23 → 가습기 48.33 → 드라이기 47.55 → 스팀다리미 46.04 → 음식물처리기 44.95 → 에어프라이어 42.29 → 탄소매트 41.33 → 미니건조기 39.94 → 청소기 38.79 → 김치냉장고 35.72.
+추천순 점수(평점 × ln 리뷰 수): 디퓨저 54.33 → 한경희 침구청소기 49.23 → 가습기 48.33 → 드라이기 47.55 → 스팀다리미 46.04 → 음식물처리기 44.95 → 에어프라이어 42.29 → 탄소매트 41.33 → 샥즈 오픈런 프로 2 41.15 → 미니건조기 39.94 → 청소기 38.79 → 김치냉장고 35.72.
 
 가격·쿠폰은 확인 시점 값입니다. 쿠폰 기한이 지나면 `index.html` 카드·각 글 페이지 `post-buy` 블록·푸터의
 기준일("가격·쿠폰은 2026년 12월 21일 기준 확인값이에요")을 함께 고쳐 주세요.
@@ -117,6 +120,7 @@ SEO용으로 페이지마다 `<title>`, `<meta name="description">`, `canonical`
 | 미닉스 미니건조기 3.5kg PRO+ | https://naver.me/5FDAhxyc |
 | 끌리젠 핸디형 스팀다리미 | https://naver.me/5FDAhRIB |
 | 한경희 UV 침구청소기 HEVS-D100 | https://naver.me/G4dcGTQz |
+| 샥즈 오픈런 프로 2 (링크프라이스) | https://lpweb.kr/click.php?m=shockzkr&a=A100712587&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fshokz.co.kr%2Fshop%2Fopenrun-pro2 |
 
 ## 올리는 법
 

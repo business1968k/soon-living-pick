@@ -59,7 +59,7 @@
             <button type="button" class="chip" data-filter="digital" aria-pressed="false">디지털</button>
           </div>
           <div class="tools">
-            <p class="result-count" id="resultCount" aria-live="polite">12개 상품</p>
+            <p class="result-count" id="resultCount" aria-live="polite">13개 상품</p>
             <div class="sorts" role="group" aria-label="정렬">
               <button type="button" class="sort-btn is-active" data-sort="pick" aria-pressed="true" title="평점과 리뷰 수를 함께 본 추천 순서">추천순</button>
               <button type="button" class="sort-btn" data-sort="discount" aria-pressed="false" title="할인율이 높은 순">할인율순</button>
@@ -74,6 +74,42 @@
     <h2 class="sr-only" id="catalogTitle">할인 상품 목록</h2>
 
     <div class="grid" id="grid">
+
+      <!-- 데스커 컴퓨터 책상 2.0 1400x700mm 화이트 · 20% · 추천점수 4.88 × ln(32,132) = 50.64 -->
+      <article class="card" data-id="desker-computer-desk-2" data-category="living" data-discount="20" data-score="50.64">
+        <a class="card-media" href="./posts/desker-computer-desk-2.html" aria-label="데스커 컴퓨터 책상 2.0 1400x700mm, 화이트 — 글 보기">
+          <img src="assets/desker-computer-desk-2.jpg" alt="데스커 컴퓨터 책상 2.0 1400x700mm, 화이트" width="1200" height="1200">
+          <span class="badge">20% OFF</span>
+          <span class="cat-tag">생활용품</span>
+          <span class="media-cta" aria-hidden="true">글 보기 →</span>
+        </a>
+        <div class="card-body">
+          <p class="meta">
+            <span class="rating">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.86 5.8 6.4.93-4.63 4.51 1.09 6.37L12 17.2l-5.72 3.01 1.09-6.37L2.74 9.33l6.4-.93z"/></svg>
+              <span>4.88</span>
+            </span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span>리뷰 32,132</span>
+          </p>
+          <h2 class="card-title"><a href="./posts/desker-computer-desk-2.html">데스커 컴퓨터 책상 2.0 <span class="model">1400x700mm, 화이트</span></a></h2>
+          <p class="point">28mm E0 상판·배선 트레이·모니터암 홀 — 전선까지 정리되는 1400×700 책상</p>
+          <div class="price-block">
+            <div class="price-row">
+              <span class="discount">20%</span>
+              <span class="price">164,000<small>원</small></span>
+              <del class="original">207,000원</del>
+            </div>
+            <p class="coupon">알림동의 3% 쿠폰 시 156,080원(앱 첫 구매까지 겹치면) · 무료배송·무료 설치</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-detail" href="./posts/desker-computer-desk-2.html">자세히 보기</a>
+            <a class="btn btn-buy" href="https://naver.me/5HyzpBNu" target="_blank" rel="noopener" onclick="gtag('event','buy_click',{product:'desker-computer-desk-2',link_url:this.href});">최저가 보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
 
       <!-- 샥즈 오픈런 프로 2 · 사은품 증정(할인 없음) · 추천점수 4.9 × ln(4,439) = 41.15 -->
       <article class="card" data-id="shokz-openrun-pro-2" data-category="digital" data-discount="0" data-score="41.15">

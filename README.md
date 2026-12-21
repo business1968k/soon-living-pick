@@ -8,8 +8,8 @@
 
 ```
 site/
-├── index.html              # 메인 (상품 카드 12개 + 카테고리 필터·정렬 + 푸터 고지)
-├── posts/                  # 개별 블로그 글 페이지 12편
+├── index.html              # 메인 (상품 카드 13개 + 카테고리 필터·정렬 + 푸터 고지)
+├── posts/                  # 개별 블로그 글 페이지 13편
 │   ├── hetras-diffuser.html      # 헤트라스 프리미엄 대용량 디퓨저 500ml×3
 │   ├── duplex-humidifier.html    # 듀플렉스 무드등 초음파 통세척 가습기 3.5L
 │   ├── jmw-dryer.html            # JMW M5001A PLUS PRO 헤어 드라이기
@@ -21,7 +21,8 @@ site/
 │   ├── minix-mini-dryer.html     # 미닉스 미니건조기 3.5kg PRO+
 │   ├── kklizen-steam-iron.html   # 끌리젠 핸디형 스팀다리미
 │   ├── haan-bedding-cleaner.html # 한경희 UV 침구청소기 HEVS-D100
-│   └── shokz-openrun-pro-2.html  # 샥즈 오픈런 프로 2 (링크프라이스)
+│   ├── shokz-openrun-pro-2.html  # 샥즈 오픈런 프로 2 (링크프라이스)
+│   └── desker-computer-desk-2.html # 데스커 컴퓨터 책상 2.0 1400x700mm, 화이트
 ├── assets/
 │   ├── style.css           # 메인 + 글 페이지 디자인 (모바일 우선 반응형)
 │   ├── app.js              # 메인 카테고리 필터 · 정렬(추천순/할인율순)
@@ -38,9 +39,10 @@ site/
 │   ├── kklizen-steam-iron.jpg # (downloads/post10-images/g01.jpg)
 │   ├── haan-bedding-cleaner.jpg # (downloads/post11-images/g01.png → 1200×1200)
 │   ├── shokz-openrun-pro-2.jpg # (downloads/post12-images/OPENRUN_PRO_2_BK → 1200×1200)
+│   ├── desker-computer-desk-2.jpg # (downloads/post13/raw/g1.jpg → 1200×1200)
 │   └── posts/{slug}/       # 글 페이지용 사진 (1200×1200, img1.jpg~)
 ├── robots.txt              # 크롤링 허용 + sitemap 위치
-├── sitemap.xml             # 메인 + 글 12편 URL
+├── sitemap.xml             # 메인 + 글 13편 URL
 └── README.md
 ```
 
@@ -99,8 +101,9 @@ SEO용으로 페이지마다 `<title>`, `<meta name="description">`, `canonical`
 | 끌리젠 핸디형 스팀다리미 (klz-si01) | `posts/kklizen-steam-iron.html` | 생활용품 | 99,000 → 74,800원 | 24% | 알림받기 300원 쿠폰 · 앱 첫 구매 10%(최대 3,000원 · 오늘까지) · 2개 구매 시 5,000원 추가 할인 | 16,526 · 4.74 |
 | 한경희 UV 침구청소기 HEVS-D100 | `posts/haan-bedding-cleaner.html` | 생활·청소가전 | 189,000 → 99,000원 | 47% | 전 고객 10,000원 쿠폰(12/24 23:59까지) · 알림동의 1,000원 쿠폰 · 앱 첫 구매 10%(최대 3,000원 · 오늘까지) | 22,601 · 4.91 |
 | 샥즈 오픈런 프로 2 (링크프라이스) | `posts/shokz-openrun-pro-2.html` | 디지털 | 249,000원 (할인 없음) | 0% | 회원 한정 스트링 백(21,900원) 증정 · 2,490P 적립 · 12/24까지 연말 감사제(101~400번째 구매 회원) | 4,439 · 4.9 |
+| 데스커 컴퓨터 책상 2.0 1400x700mm, 화이트 | `posts/desker-computer-desk-2.html` | 생활용품 | 207,000 → 164,000원 | 20% | 알림동의 3% 4,920원(6일 남음) · 앱 첫 구매 3,000원(오늘까지) → 최대 156,080원 · 무료배송·전문 설치 | 32,132 · 4.88 |
 
-추천순 점수(평점 × ln 리뷰 수): 디퓨저 54.33 → 한경희 침구청소기 49.23 → 가습기 48.33 → 드라이기 47.55 → 스팀다리미 46.04 → 음식물처리기 44.95 → 에어프라이어 42.29 → 탄소매트 41.33 → 샥즈 오픈런 프로 2 41.15 → 미니건조기 39.94 → 청소기 38.79 → 김치냉장고 35.72.
+추천순 점수(평점 × ln 리뷰 수): 디퓨저 54.33 → 데스커 컴퓨터 책상 2.0 50.64 → 한경희 침구청소기 49.23 → 가습기 48.33 → 드라이기 47.55 → 스팀다리미 46.04 → 음식물처리기 44.95 → 에어프라이어 42.29 → 탄소매트 41.33 → 샥즈 오픈런 프로 2 41.15 → 미니건조기 39.94 → 청소기 38.79 → 김치냉장고 35.72.
 
 가격·쿠폰은 확인 시점 값입니다. 쿠폰 기한이 지나면 `index.html` 카드·각 글 페이지 `post-buy` 블록·푸터의
 기준일("가격·쿠폰은 2026년 12월 21일 기준 확인값이에요")을 함께 고쳐 주세요.
@@ -121,6 +124,7 @@ SEO용으로 페이지마다 `<title>`, `<meta name="description">`, `canonical`
 | 끌리젠 핸디형 스팀다리미 | https://naver.me/5FDAhRIB |
 | 한경희 UV 침구청소기 HEVS-D100 | https://naver.me/G4dcGTQz |
 | 샥즈 오픈런 프로 2 (링크프라이스) | https://lpweb.kr/click.php?m=shockzkr&a=A100712587&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fshokz.co.kr%2Fshop%2Fopenrun-pro2 |
+| 데스커 컴퓨터 책상 2.0 1400x700mm | https://naver.me/5HyzpBNu |
 
 ## 올리는 법
 

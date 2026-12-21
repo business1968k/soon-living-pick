@@ -877,6 +877,14 @@ a.card-media:active img { transform: scale(1.03); }
   color: var(--ink-2);
 }
 
+.post-deadline {
+  margin: 9px 0 0;
+  font-size: 15px;
+  font-weight: 760;
+  line-height: 1.5;
+  color: #B3411F;
+}
+
 .buy-cta {
   display: flex;
   align-items: center;

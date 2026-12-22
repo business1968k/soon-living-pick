@@ -44,10 +44,12 @@
   --c-pickle: #34d399;
   --c-aside: #a78bfa;
   --c-ssureung: #60a5fa;
+  --c-codex: #5eead4;
   --ssun-soft: rgba(251, 191, 36, 0.14);
   --pickle-soft: rgba(52, 211, 153, 0.14);
   --aside-soft: rgba(167, 139, 250, 0.16);
   --ssureung-soft: rgba(96, 165, 250, 0.15);
+  --codex-soft: rgba(94, 234, 212, 0.14);
 
   --st-req: #fbbf24;
   --st-req-bg: rgba(251, 191, 36, 0.14);
@@ -97,10 +99,12 @@
   --c-pickle: #047857;
   --c-aside: #6d28d9;
   --c-ssureung: #1d4ed8;
+  --c-codex: #0f766e;
   --ssun-soft: rgba(217, 119, 6, 0.12);
   --pickle-soft: rgba(5, 150, 105, 0.12);
   --aside-soft: rgba(124, 58, 237, 0.11);
   --ssureung-soft: rgba(37, 99, 235, 0.11);
+  --codex-soft: rgba(15, 118, 110, 0.12);
 
   --st-req: #b45309;
   --st-req-bg: rgba(245, 158, 11, 0.16);
@@ -165,6 +169,7 @@ h1, h2, h3, p { margin: 0; }
 .av-pickle { background: linear-gradient(135deg, #34d399, #0d9488); }
 .av-aside  { background: linear-gradient(135deg, #a78bfa, #6366f1); }
 .av-ssureung   { background: linear-gradient(135deg, #60a5fa, #2563eb); }
+.av-codex      { background: linear-gradient(135deg, #14b8a6, #115e59); }
 .av-unknown{ background: linear-gradient(135deg, #94a3b8, #64748b); }
 
 /* ---------- 공통 버튼 ---------- */
@@ -365,15 +370,15 @@ h1, h2, h3, p { margin: 0; }
 }
 .who-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 8px;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
 }
 .who-card {
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 4px;
-  padding: 11px 6px 9px;
+  padding: 11px 4px 9px;
   border-radius: 15px;
   border: 1.5px solid var(--border);
   background: var(--panel-2);
@@ -385,8 +390,8 @@ h1, h2, h3, p { margin: 0; }
 .who-card:hover { border-color: var(--border-strong); }
 .who-card:active { transform: scale(0.98); }
 .who-card .avatar { width: 34px; height: 34px; font-size: 13px; margin-bottom: 2px; }
-.who-name { font-size: 13px; font-weight: 800; letter-spacing: -0.01em; }
-.who-role { font-size: 10.5px; color: var(--text-faint); font-weight: 600; white-space: nowrap; }
+.who-name { font-size: 12.5px; font-weight: 800; letter-spacing: -0.01em; }
+.who-role { font-size: 10px; color: var(--text-faint); font-weight: 600; white-space: nowrap; }
 
 .who-card[data-participant="쑨"].active {
   border-color: var(--c-ssun);
@@ -407,6 +412,11 @@ h1, h2, h3, p { margin: 0; }
   border-color: var(--c-ssureung);
   background: var(--ssureung-soft);
   box-shadow: 0 0 0 3px var(--ssureung-soft);
+}
+.who-card[data-participant="코드엑스"].active {
+  border-color: var(--c-codex);
+  background: var(--codex-soft);
+  box-shadow: 0 0 0 3px var(--codex-soft);
 }
 
 /* 입력 필드 */
@@ -667,6 +677,7 @@ h1, h2, h3, p { margin: 0; }
 .dot-pickle { background: var(--c-pickle); }
 .dot-aside { background: var(--c-aside); }
 .dot-ssureung { background: var(--c-ssureung); }
+.dot-codex { background: var(--c-codex); }
 .dot-active { background: var(--st-req); }
 
 /* 메시지 영역 */
@@ -737,6 +748,7 @@ h1, h2, h3, p { margin: 0; }
 .msg.p-pickle { --who: var(--c-pickle); --who-soft: var(--pickle-soft); }
 .msg.p-aside  { --who: var(--c-aside);  --who-soft: var(--aside-soft); }
 .msg.p-ssureung   { --who: var(--c-ssureung);   --who-soft: var(--ssureung-soft); }
+.msg.p-codex      { --who: var(--c-codex);      --who-soft: var(--codex-soft); }
 .msg.p-unknown{ --who: var(--text-dim); --who-soft: var(--chip); }
 
 .msg-main {
@@ -830,6 +842,7 @@ h1, h2, h3, p { margin: 0; }
 .mention-pickle { color: var(--c-pickle); background: var(--pickle-soft); }
 .mention-aside  { color: var(--c-aside);  background: var(--aside-soft); }
 .mention-ssureung   { color: var(--c-ssureung);   background: var(--ssureung-soft); }
+.mention-codex      { color: var(--c-codex);      background: var(--codex-soft); }
 
 .codeblock {
   margin: 8px 0;
@@ -950,6 +963,7 @@ h1, h2, h3, p { margin: 0; }
 .m-pickle { color: var(--c-pickle); background: var(--pickle-soft); }
 .m-aside  { color: var(--c-aside);  background: var(--aside-soft); }
 .m-ssureung   { color: var(--c-ssureung);   background: var(--ssureung-soft); }
+.m-codex      { color: var(--c-codex);      background: var(--codex-soft); }
 
 .status-picker { gap: 4px; }
 .status-opt {

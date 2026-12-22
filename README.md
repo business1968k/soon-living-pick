@@ -8,8 +8,8 @@
 
 ```
 site/
-├── index.html              # 메인 (상품 카드 17개 + 카테고리 필터·정렬 + 푸터 고지)
-├── posts/                  # 개별 블로그 글 페이지 17편
+├── index.html              # 메인 (상품 카드 18개 + 카테고리 필터·정렬 + 푸터 고지)
+├── posts/                  # 개별 블로그 글 페이지 18편
 │   ├── hetras-diffuser.html      # 헤트라스 프리미엄 대용량 디퓨저 500ml×3
 │   ├── duplex-humidifier.html    # 듀플렉스 무드등 초음파 통세척 가습기 3.5L
 │   ├── jmw-dryer.html            # JMW M5001A PLUS PRO 헤어 드라이기
@@ -26,7 +26,8 @@ site/
 │   ├── samsung-cube-air-purifier.html # 삼성 큐브 무풍 공기청정기 30평형 화이트 (링크프라이스)
 │   ├── puresome-shower-filter.html # 바디럽 퓨어썸 컬러 필터 샤워기 아쿠아민트
 │   └── thinkpad-e14-gen7.html    # 레노버 ThinkPad E14 Gen 7 (AMD) (링크프라이스)
-│   └── tefal-magichands-pan-set.html # 테팔 매직핸즈 인덕션 스텐 프라이팬 3종 세트
+│   ├── tefal-magichands-pan-set.html # 테팔 매직핸즈 인덕션 스텐 프라이팬 3종 세트
+│   └── marshall-acton-iii.html   # 마샬 액튼 III 블루투스 홈 스피커 (링크프라이스)
 ├── assets/
 │   ├── style.css           # 메인 + 글 페이지 디자인 (모바일 우선 반응형)
 │   ├── app.js              # 메인 카테고리 필터 · 정렬(추천순/할인율순)
@@ -48,9 +49,10 @@ site/
 │   ├── puresome-shower-filter.jpg # (downloads/post15/gallery/g1.img → 1200×1200)
 │   ├── thinkpad-e14-gen7.jpg # (downloads/post16/raw/hero.img → 1200×1200)
 │   ├── tefal-magichands-pan-set.jpg # (downloads/post17/img1.jpg → 1200×1200)
+│   ├── marshall-acton-iii.jpg # (downloads/post18/marshall/g1.jpg → 1200×1200)
 │   └── posts/{slug}/       # 글 페이지용 사진 (1200×1200, img1.jpg~)
 ├── robots.txt              # 크롤링 허용 + sitemap 위치
-├── sitemap.xml             # 메인 + 글 17편 URL
+├── sitemap.xml             # 메인 + 글 18편 URL
 └── README.md
 ```
 
@@ -114,8 +116,9 @@ SEO용으로 페이지마다 `<title>`, `<meta name="description">`, `canonical`
 | 바디럽 퓨어썸 컬러 필터 샤워기 아쿠아민트 | `posts/puresome-shower-filter.html` | 생활용품 | 60,900 → 29,900원 | 50% | 별도 쿠폰 없음 · 상세페이지 브랜드 프로모션 '선물대첩' 12/24까지 알림받기 쿠폰 1,000원 더 · 호스 미포함(단품) · 6개월 SET 39,900원 / 1년 SET 49,900원 · 무료배송 | 15,953 · 4.88 |
 | 레노버 ThinkPad E14 Gen 7 (AMD) 21T0CTO1WWKR1 (링크프라이스) | `posts/thinkpad-e14-gen7.html` | 디지털 | 1,931,703 → 1,141,977원 | 40% | 12월 할인코드 LVLINKPRICE(12/1~12/31 · 자체 할인가에서 추가 할인) · My Lenovo 리워드 31,140원 · Lenovo Pro 최대 6% · Lenovo Education 100만 원 이상 50,000원 할인 · 무료배송(주문제작 · 1/19 이전 도착 예정) | 65 · 4.6 |
 | 테팔 매직핸즈 인덕션 스텐 트라이미 프라이팬 3종 세트 | `posts/tefal-magichands-pan-set.html` | 생활용품 | 100,900 → 54,000원 | 46% | N배송 3,000원(12/23 08:59) · 앱 첫구매 3,000원(12/22 23:59) · 알림동의 1,000원(12/31 23:59) · 무료배송 · 12/27 23:59까지 · 최대구매 2개 · 최대 적립 13,800원 | 7,209 · 4.8 |
+| 마샬 액튼 III 블루투스 홈 스피커 (링크프라이스) | `posts/marshall-acton-iii.html` | 디지털 | 460,000 → 349,000원 | 24% | 2026 홀리데이 세일(종료일 미표기) · 3~6 영업일 배송(중국 선전 출고) · 반품 30일(연말 선물 1/31까지) · 온라인 구매 스피커 2년 보증 · 브라운 품절 | 507 · 4.9 |
 
-추천순 점수(평점 × ln 리뷰 수): 디퓨저 54.33 → 데스커 컴퓨터 책상 2.0 50.64 → 한경희 침구청소기 49.23 → 가습기 48.33 → 드라이기 47.55 → 퓨어썸 컬러 필터 샤워기 47.23 → 스팀다리미 46.04 → 음식물처리기 44.95 → 테팔 매직핸즈 프라이팬 3종 42.64 → 에어프라이어 42.29 → 탄소매트 41.33 → 샥즈 오픈런 프로 2 41.15 → 미니건조기 39.94 → 청소기 38.79 → 김치냉장고 35.72 → 삼성 큐브 무풍 공기청정기 30평형 23.82 → 레노버 ThinkPad E14 Gen 7 19.20.
+추천순 점수(평점 × ln 리뷰 수): 디퓨저 54.33 → 데스커 컴퓨터 책상 2.0 50.64 → 한경희 침구청소기 49.23 → 가습기 48.33 → 드라이기 47.55 → 퓨어썸 컬러 필터 샤워기 47.23 → 스팀다리미 46.04 → 음식물처리기 44.95 → 테팔 매직핸즈 프라이팬 3종 42.64 → 에어프라이어 42.29 → 탄소매트 41.33 → 샥즈 오픈런 프로 2 41.15 → 미니건조기 39.94 → 청소기 38.79 → 김치냉장고 35.72 → 마샬 액튼 III 30.52 → 삼성 큐브 무풍 공기청정기 30평형 23.82 → 레노버 ThinkPad E14 Gen 7 19.20.
 
 가격·쿠폰은 확인 시점 값입니다. 쿠폰 기한이 지나면 `index.html` 카드·각 글 페이지 `post-buy` 블록·푸터의
 기준일("가격·쿠폰은 2026년 12월 22일 기준 확인값이에요")을 함께 고쳐 주세요.
@@ -141,6 +144,7 @@ SEO용으로 페이지마다 `<title>`, `<meta name="description">`, `canonical`
 | 퓨어썸 컬러 필터 샤워기 아쿠아민트 | https://naver.me/5IfjLMmN |
 | 레노버 ThinkPad E14 Gen 7 (링크프라이스) | https://lpweb.kr/click.php?m=lenovo&a=A100712587&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lenovo.com%2Fkr%2Fko%2Fp%2Flaptops%2Fthinkpad%2Fthinkpade%2Flenovo-thinkpad-e14-gen-7-14-inch-amd-laptop%2F21t0cto1wwkr1 |
 | 테팔 매직핸즈 인덕션 스텐 프라이팬 3종 세트 | https://naver.me/GSQK3uyU |
+| 마샬 액튼 III 블루투스 홈 스피커 (링크프라이스) | https://lpweb.kr/click.php?m=marshall&a=A100712587&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.marshallheadphones.com%2Fkr%2Fko%2Fproduct%2Facton-iii%3Fpid%3D1009086 |
 
 ## 올리는 법
 

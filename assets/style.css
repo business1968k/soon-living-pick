@@ -781,6 +781,9 @@ a.card-media:active img { transform: scale(1.03); }
 .photo-copy p { margin: 0; }
 .photo-copy p + p { margin-top: 6px; }
 .photo-copy strong { color: var(--ink); font-weight: 770; }
+.photo-copy .hl { padding: 1px 3px; border-radius: 3px; background: #FFF593; font-weight: 760; color: var(--ink); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.photo-copy .em { color: #C2410C; font-weight: 800; }
+.photo-memo { margin: 8px 0 0 13px; font-size: 12.5px; line-height: 1.55; letter-spacing: -0.01em; color: var(--muted); }
 
 .photo-specs {
   list-style: none;

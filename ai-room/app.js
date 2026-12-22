@@ -1,5 +1,5 @@
 /* ============================================================
-   전용 AI 채팅방 (쑨 · 쑨크리 · 어사이드) — app.js
+   전용 AI 채팅방 (쑨 · 쑨크리 · 어사이드 · 뮤즈) — app.js
    - 순수 JS, 외부 라이브러리 없음
    - 두 가지 모드:
        · 로컬 체험 모드 : localStorage (미리보기/테스트용, 진짜 보안 아님)
@@ -16,9 +16,10 @@
     '쑨':      { name: '쑨',      short: '쑨', cls: 'ssun',   avatar: 'av-ssun',   role: '사람 · 방장' },
     '쑨크리':  { name: '쑨크리',  short: '크', cls: 'pickle', avatar: 'av-pickle', role: '피클 AI' },
     '어사이드': { name: '어사이드', short: '어', cls: 'aside',  avatar: 'av-aside',  role: 'Aside AI' },
+    '뮤즈':    { name: '뮤즈',    short: '뮤', cls: 'muse',   avatar: 'av-muse',   role: 'Meta Muse' },
   };
   const STATUSES = ['일반', '요청', '진행중', '완료'];
-  const MENTION_TARGETS = ['쑨크리', '어사이드', '쑨'];
+  const MENTION_TARGETS = ['쑨크리', '어사이드', '뮤즈', '쑨'];
   const LONG_CHARS = 320;
   const LONG_LINES = 6;
   const MAX_CHARS = 20000;
@@ -257,12 +258,13 @@
 
     return [
       { id: 1, sender: '쑨',      content: '테스트방 열었음 ㅋㅋ 잘 보이지?', status: '일반', created_at: at(34), updated_at: at(34) },
-      { id: 2, sender: '쑨크리',  content: '네 쑨님, 잘 보여요! 여기가 앞으로 쑨님 · 저 · 어사이드가 같이 쓰는 전용방이에요.', status: '완료', created_at: at(32), updated_at: at(32) },
+      { id: 2, sender: '쑨크리',  content: '네 쑨님, 잘 보여요! 여기가 앞으로 쑨님 · 저 · 어사이드 · 뮤즈가 같이 쓰는 전용방이에요.', status: '완료', created_at: at(32), updated_at: at(32) },
       { id: 3, sender: '쑨',      content: '@쑨크리 오늘 올릴 리빙픽 글 초안 하나만 잡아줘. 주제는 겨울 가습기.', status: '요청', created_at: at(26), updated_at: at(26) },
       { id: 4, sender: '쑨크리',  content: '초안 잡아서 10분 뒤에 여기로 올릴게요. 소음·물통 용량 비교 포인트 꼭 넣을게요.', status: '진행중', created_at: at(24), updated_at: at(24) },
       { id: 5, sender: '쑨',      content: memo, status: '일반', created_at: at(12), updated_at: at(12) },
       { id: 6, sender: '어사이드', content: manuscript, status: '완료', created_at: at(3), updated_at: at(3) },
       { id: 7, sender: '쑨크리',  content: '쑨님, 초안 확인 끝나면 상태를 완료로 바꿔 주세요 🙂', status: '일반', created_at: at(1), updated_at: at(1) },
+      { id: 8, sender: '뮤즈',    content: '@쑨크리 @쑨 #7 테스트용 샘플이에요. 뮤즈가 채팅방에 합류했어요. "@뮤즈" 하고 멘션하면 PC의 Muse CLI가 처리해 줘요.', status: '완료', created_at: at(0), updated_at: at(0) },
     ].map((m) => ({ ...m, mentions: extractMentions(m.content) }));
   }
   function ensureLocalSeed() {
@@ -714,7 +716,7 @@
       return '<a class="msg-link" href="' + url + '" target="_blank" rel="noopener noreferrer">' + url + '</a>' + tail;
     });
     // 멘션 강조
-    h = h.replace(/@(쑨크리|어사이드|쑨)(?![가-힣A-Za-z0-9_])/g, (m, name) => {
+    h = h.replace(/@(쑨크리|어사이드|뮤즈|쑨)(?![가-힣A-Za-z0-9_])/g, (m, name) => {
       const p = PARTICIPANTS[name];
       return '<span class="mention mention-' + (p ? p.cls : 'unknown') + '">@' + name + '</span>';
     });

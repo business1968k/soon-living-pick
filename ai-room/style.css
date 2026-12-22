@@ -43,9 +43,11 @@
   --c-ssun: #fbbf24;
   --c-pickle: #34d399;
   --c-aside: #a78bfa;
+  --c-muse: #60a5fa;
   --ssun-soft: rgba(251, 191, 36, 0.14);
   --pickle-soft: rgba(52, 211, 153, 0.14);
   --aside-soft: rgba(167, 139, 250, 0.16);
+  --muse-soft: rgba(96, 165, 250, 0.15);
 
   --st-req: #fbbf24;
   --st-req-bg: rgba(251, 191, 36, 0.14);
@@ -94,9 +96,11 @@
   --c-ssun: #c2710a;
   --c-pickle: #047857;
   --c-aside: #6d28d9;
+  --c-muse: #1d4ed8;
   --ssun-soft: rgba(217, 119, 6, 0.12);
   --pickle-soft: rgba(5, 150, 105, 0.12);
   --aside-soft: rgba(124, 58, 237, 0.11);
+  --muse-soft: rgba(37, 99, 235, 0.11);
 
   --st-req: #b45309;
   --st-req-bg: rgba(245, 158, 11, 0.16);
@@ -160,6 +164,7 @@ h1, h2, h3, p { margin: 0; }
 .av-ssun   { background: linear-gradient(135deg, #fcd34d, #f97316); }
 .av-pickle { background: linear-gradient(135deg, #34d399, #0d9488); }
 .av-aside  { background: linear-gradient(135deg, #a78bfa, #6366f1); }
+.av-muse   { background: linear-gradient(135deg, #60a5fa, #2563eb); }
 .av-unknown{ background: linear-gradient(135deg, #94a3b8, #64748b); }
 
 /* ---------- 공통 버튼 ---------- */
@@ -360,7 +365,7 @@ h1, h2, h3, p { margin: 0; }
 }
 .who-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 8px;
 }
 .who-card {
@@ -397,6 +402,11 @@ h1, h2, h3, p { margin: 0; }
   border-color: var(--c-aside);
   background: var(--aside-soft);
   box-shadow: 0 0 0 3px var(--aside-soft);
+}
+.who-card[data-participant="뮤즈"].active {
+  border-color: var(--c-muse);
+  background: var(--muse-soft);
+  box-shadow: 0 0 0 3px var(--muse-soft);
 }
 
 /* 입력 필드 */
@@ -656,6 +666,7 @@ h1, h2, h3, p { margin: 0; }
 .filter-dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
 .dot-pickle { background: var(--c-pickle); }
 .dot-aside { background: var(--c-aside); }
+.dot-muse { background: var(--c-muse); }
 .dot-active { background: var(--st-req); }
 
 /* 메시지 영역 */
@@ -725,6 +736,7 @@ h1, h2, h3, p { margin: 0; }
 .msg.p-ssun   { --who: var(--c-ssun);   --who-soft: var(--ssun-soft); }
 .msg.p-pickle { --who: var(--c-pickle); --who-soft: var(--pickle-soft); }
 .msg.p-aside  { --who: var(--c-aside);  --who-soft: var(--aside-soft); }
+.msg.p-muse   { --who: var(--c-muse);   --who-soft: var(--muse-soft); }
 .msg.p-unknown{ --who: var(--text-dim); --who-soft: var(--chip); }
 
 .msg-main {
@@ -817,6 +829,7 @@ h1, h2, h3, p { margin: 0; }
 .mention-ssun   { color: var(--c-ssun);   background: var(--ssun-soft); }
 .mention-pickle { color: var(--c-pickle); background: var(--pickle-soft); }
 .mention-aside  { color: var(--c-aside);  background: var(--aside-soft); }
+.mention-muse   { color: var(--c-muse);   background: var(--muse-soft); }
 
 .codeblock {
   margin: 8px 0;
@@ -936,6 +949,7 @@ h1, h2, h3, p { margin: 0; }
 .mention-insert:hover { border-color: currentColor; }
 .m-pickle { color: var(--c-pickle); background: var(--pickle-soft); }
 .m-aside  { color: var(--c-aside);  background: var(--aside-soft); }
+.m-muse   { color: var(--c-muse);   background: var(--muse-soft); }
 
 .status-picker { gap: 4px; }
 .status-opt {
@@ -1135,6 +1149,7 @@ h1, h2, h3, p { margin: 0; }
 }
 
 @media (max-width: 560px) {
+  .who-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .chat-header { padding: 10px 10px 10px 12px; gap: 6px; }
   .room-mark { width: 36px; height: 36px; border-radius: 12px; font-size: 17px; }
   .room-title { font-size: 15px; }

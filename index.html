@@ -59,7 +59,7 @@
             <button type="button" class="chip" data-filter="digital" aria-pressed="false">디지털</button>
           </div>
           <div class="tools">
-            <p class="result-count" id="resultCount" aria-live="polite">20개 상품</p>
+            <p class="result-count" id="resultCount" aria-live="polite">21개 상품</p>
             <div class="sorts" role="group" aria-label="정렬">
               <button type="button" class="sort-btn is-active" data-sort="pick" aria-pressed="true" title="평점과 리뷰 수를 함께 본 추천 순서">추천순</button>
               <button type="button" class="sort-btn" data-sort="discount" aria-pressed="false" title="할인율이 높은 순">할인율순</button>
@@ -74,6 +74,42 @@
     <h2 class="sr-only" id="catalogTitle">할인 상품 목록</h2>
 
     <div class="grid" id="grid">
+
+      <!-- 아이패드 에어 5세대 M1 리퍼 · 40% · 추천점수 5.0 × ln(188) = 26.18 -->
+      <article class="card" data-id="ipad-air-5-refurb" data-category="digital" data-discount="40" data-score="26.18">
+        <a class="card-media" href="./posts/ipad-air-5-refurb.html" aria-label="아이패드 에어 5세대 M1 리퍼, 40% 65만원대 정리 — 글 보기">
+          <img src="assets/ipad-air-5-refurb.jpg" alt="아이패드 에어 5세대 M1 리퍼" width="1200" height="1200">
+          <span class="badge">40% OFF</span>
+          <span class="cat-tag">디지털</span>
+          <span class="media-cta" aria-hidden="true">글 보기 →</span>
+        </a>
+        <div class="card-body">
+          <p class="meta">
+            <span class="rating">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.86 5.8 6.4.93-4.63 4.51 1.09 6.37L12 17.2l-5.72 3.01 1.09-6.37L2.74 9.33l6.4-.93z"/></svg>
+              <span>5.0</span>
+            </span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span>리뷰 188</span>
+          </p>
+          <h2 class="card-title"><a href="./posts/ipad-air-5-refurb.html">아이패드 에어 5세대 M1 리퍼, 40% 65만원대 정리</a></h2>
+          <p class="point">M1·10.9인치·461g — A+급 리퍼에 블루투스 키보드 무료 증정</p>
+          <div class="price-block">
+            <div class="price-row">
+              <span class="discount">40%</span>
+              <span class="price">659,000<small>원</small></span>
+              <del class="original">1,099,000원</del>
+            </div>
+            <p class="coupon">무료배송 · 12/23 하루 한정 5% 추가할인 · 재고 4개 · 블루투스 키보드 무료 증정</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-detail" href="./posts/ipad-air-5-refurb.html">자세히 보기</a>
+            <a class="btn btn-buy" href="https://lpweb.kr/click.php?m=refurlab&a=A100712587&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.refurlab.com%2Fgoods%2Fgoods_view.php%3FgoodsNo%3D1000024199" target="_blank" rel="noopener" onclick="gtag('event','buy_click',{product:'ipad-air-5-refurb',link_url:this.href});">최저가 보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
 
       <!-- LG 프라엘 써마샷 얼티밋 197g · 16% · 추천점수 4.79 × ln(5,956) = 41.64 -->
       <article class="card" data-id="lgpral-thermashot-ultimate" data-category="beauty" data-discount="16" data-score="41.64">

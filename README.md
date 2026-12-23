@@ -8,8 +8,8 @@
 
 ```
 site/
-├── index.html              # 메인 (상품 카드 20개 + 카테고리 필터·정렬 + 푸터 고지)
-├── posts/                  # 개별 블로그 글 페이지 20편
+├── index.html              # 메인 (상품 카드 21개 + 카테고리 필터·정렬 + 푸터 고지)
+├── posts/                  # 개별 블로그 글 페이지 21편
 │   ├── hetras-diffuser.html      # 헤트라스 프리미엄 대용량 디퓨저 500ml×3
 │   ├── duplex-humidifier.html    # 듀플렉스 무드등 초음파 통세척 가습기 3.5L
 │   ├── jmw-dryer.html            # JMW M5001A PLUS PRO 헤어 드라이기
@@ -29,7 +29,8 @@ site/
 │   ├── tefal-magichands-pan-set.html # 테팔 매직핸즈 인덕션 스텐 프라이팬 3종 세트
 │   ├── marshall-acton-iii.html   # 마샬 액튼 III 블루투스 홈 스피커 (링크프라이스)
 │   ├── bazaar-wintervillage-blanket.html # 바자르 윈터빌리지 먼지없는 극세사 양면 차렵이불 SS
-│   └── lgpral-thermashot-ultimate.html # LG 프라엘 써마샷 얼티밋 197g
+│   ├── lgpral-thermashot-ultimate.html # LG 프라엘 써마샷 얼티밋 197g
+│   └── ipad-air-5-refurb.html    # 아이패드 에어 5세대 M1 리퍼 (링크프라이스)
 ├── assets/
 │   ├── style.css           # 메인 + 글 페이지 디자인 (모바일 우선 반응형)
 │   ├── app.js              # 메인 카테고리 필터 · 정렬(추천순/할인율순)
@@ -54,9 +55,10 @@ site/
 │   ├── marshall-acton-iii.jpg # (downloads/post18/marshall/g1.jpg → 1200×1200)
 │   ├── bazaar-wintervillage-blanket.jpg # (work/post19/gallery/g02 → 1200×1200)
 │   ├── lgpral-thermashot-ultimate.jpg # (work/post20/gallery 세트컷 → 1200×1200)
+│   ├── ipad-air-5-refurb.jpg # (리퍼연구소 상품 배너 → 1200×1200)
 │   └── posts/{slug}/       # 글 페이지용 사진 (1200×1200, img1.jpg~)
 ├── robots.txt              # 크롤링 허용 + sitemap 위치
-├── sitemap.xml             # 메인 + 글 20편 URL
+├── sitemap.xml             # 메인 + 글 21편 URL
 └── README.md
 ```
 
@@ -123,8 +125,9 @@ SEO용으로 페이지마다 `<title>`, `<meta name="description">`, `canonical`
 | 마샬 액튼 III 블루투스 홈 스피커 (링크프라이스) | `posts/marshall-acton-iii.html` | 디지털 | 460,000 → 349,000원 | 24% | 2026 홀리데이 세일(종료일 미표기) · 3~6 영업일 배송(중국 선전 출고) · 반품 30일(연말 선물 1/31까지) · 온라인 구매 스피커 2년 보증 · 브라운 품절 | 507 · 4.9 |
 | 바자르 윈터빌리지 먼지없는 극세사 양면 겨울 차렵이불 SS | `posts/bazaar-wintervillage-blanket.html` | 생활용품 | 79,800 → 43,900원 | 44% | 스토어 전 고객 1,000원 · 앱 첫구매 10% 최대 3,000원(12/22 23:59까지) → 최대 39,900원 · 무료배송 · 할인 종료일 미표기 · 색상 베니스로드·로마브릿지·오슬로밸리(케이프타운 품절) | 3,228 · 4.84 |
 | LG 프라엘 써마샷 얼티밋 197g | `posts/lgpral-thermashot-ultimate.html` | 뷰티가전 | 599,000 → 503,000원 | 16% | 알림동의 5,000원 · 앱 첫구매 10% 최대 3,000원(12/23까지 표시) · 라운지 1,000원 → 최대 494,000원 · 무료배송 · 오늘 도착 · 행사 12/10~12/24 · 시즌 한정 쇼핑백 12/31까지 · 할인 종료일 미표기 | 5,956 · 4.79 |
+| 아이패드 에어 5세대 M1 리퍼 (링크프라이스) | `posts/ipad-air-5-refurb.html` | 디지털 | 1,099,000 → 659,000원 | 40% | 12/23 하루 한정 5% 추가할인 타임세일 · 재고 4개(A+급 퍼플·블루 Wi-Fi 659,000원 / 스그 셀룰러 풀박스 709,000원 · S·A·A-급 품절) · 블루투스 키보드 무료 증정 · 무료배송 · 무상 A/S 소프트웨어 3년·하드웨어 3개월 | 188 · 5.0 |
 
-추천순 점수(평점 × ln 리뷰 수): 디퓨저 54.33 → 데스커 컴퓨터 책상 2.0 50.64 → 한경희 침구청소기 49.23 → 가습기 48.33 → 드라이기 47.55 → 퓨어썸 컬러 필터 샤워기 47.23 → 스팀다리미 46.04 → 음식물처리기 44.95 → 테팔 매직핸즈 프라이팬 3종 42.64 → 에어프라이어 42.29 → LG 프라엘 써마샷 얼티밋 41.64 → 탄소매트 41.33 → 샥즈 오픈런 프로 2 41.15 → 미니건조기 39.94 → 바자르 극세사 차렵이불 39.11 → 청소기 38.79 → 김치냉장고 35.72 → 마샬 액튼 III 30.52 → 삼성 큐브 무풍 공기청정기 30평형 23.82 → 레노버 ThinkPad E14 Gen 7 19.20.
+추천순 점수(평점 × ln 리뷰 수): 디퓨저 54.33 → 데스커 컴퓨터 책상 2.0 50.64 → 한경희 침구청소기 49.23 → 가습기 48.33 → 드라이기 47.55 → 퓨어썸 컬러 필터 샤워기 47.23 → 스팀다리미 46.04 → 음식물처리기 44.95 → 테팔 매직핸즈 프라이팬 3종 42.64 → 에어프라이어 42.29 → LG 프라엘 써마샷 얼티밋 41.64 → 탄소매트 41.33 → 샥즈 오픈런 프로 2 41.15 → 미니건조기 39.94 → 바자르 극세사 차렵이불 39.11 → 청소기 38.79 → 김치냉장고 35.72 → 마샬 액튼 III 30.52 → 삼성 큐브 무풍 공기청정기 30평형 23.82 → 아이패드 에어 5세대 M1 리퍼 26.18 → 레노버 ThinkPad E14 Gen 7 19.20.
 
 가격·쿠폰은 확인 시점 값입니다. 쿠폰 기한이 지나면 `index.html` 카드·각 글 페이지 `post-buy` 블록·푸터의
 기준일("가격·쿠폰은 2026년 12월 23일 기준 확인값이에요")을 함께 고쳐 주세요.
@@ -153,6 +156,7 @@ SEO용으로 페이지마다 `<title>`, `<meta name="description">`, `canonical`
 | 마샬 액튼 III 블루투스 홈 스피커 (링크프라이스) | https://lpweb.kr/click.php?m=marshall&a=A100712587&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.marshallheadphones.com%2Fkr%2Fko%2Fproduct%2Facton-iii%3Fpid%3D1009086 |
 | 바자르 극세사 차렵이불 SS | https://naver.me/5Ol7o2iG |
 | LG 프라엘 써마샷 얼티밋 | https://naver.me/FLEYTlav |
+| 아이패드 에어 5세대 M1 리퍼 (링크프라이스) | https://lpweb.kr/click.php?m=refurlab&a=A100712587&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.refurlab.com%2Fgoods%2Fgoods_view.php%3FgoodsNo%3D1000024199 |
 
 ## 올리는 법
 

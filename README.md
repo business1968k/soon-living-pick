@@ -156,7 +156,7 @@ SEO용으로 페이지마다 `<title>`, `<meta name="description">`, `canonical`
 | 마샬 액튼 III 블루투스 홈 스피커 (링크프라이스) | https://lpweb.kr/click.php?m=marshall&a=A100712587&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.marshallheadphones.com%2Fkr%2Fko%2Fproduct%2Facton-iii%3Fpid%3D1009086 |
 | 바자르 극세사 차렵이불 SS | https://naver.me/5Ol7o2iG |
 | LG 프라엘 써마샷 얼티밋 | https://naver.me/FLEYTlav |
-| 아이패드 에어 5세대 M1 리퍼 (링크프라이스) | https://lpweb.kr/click.php?m=refurlab&a=A100712587&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.refurlab.com%2Fgoods%2Fgoods_view.php%3FgoodsNo%3D1000024199 |
+| 아이패드 에어 5세대 M1 리퍼 (링크프라이스) | https://lpweb.kr/click.php?m=refurlab&a=A100712587&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.refurlab.com%2Fgoods%2Fgoods_view.php%3FgoodsNo%3D1000024199%26utm_source%3Dlinkprice%26utm_medium%3Daffiliate%26utm_campaign%3DA100712587 |
 
 ## 올리는 법
 

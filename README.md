@@ -121,7 +121,7 @@ SEO용으로 페이지마다 `<title>`, `<meta name="description">`, `canonical`
 - 제휴 링크는 `a.buy-cta`(맨 아래)와 `a.top-offer-btn`(상단) 두 곳에 **같은 href**를 넣습니다.
 - `aside.top-offer`는 `div.post-hook` 바로 아래, 첫 번째 `figure.post-photo` 위에 둡니다.
   - `.top-offer-copy`: 글에서 검증한 고민 해결·체감 변화 한 줄. 할인율·가격을 메인 타이틀처럼 크게 외치지 않습니다.
-  - `.top-offer-deal`: `45% 할인 · 704,000원` + 정가(`del.top-offer-was`) + `무료배송`·적립 같은 혜택을 **작고 깔끔한 보조 한 줄**로. 실제 값만 쓰고 과장·가짜 마감 카운트다운은 금지. 할인 없는 글은 할인율을 빼고 가격·혜택만 씁니다.
+  - `.top-offer-deal`: `45% 할인 · 704,000원` + `무료배송`·적립 같은 혜택을 **작고 깔끔한 보조 한 줄**로. 실제 값만 쓰고 과장·가짜 마감 카운트다운은 금지. 할인 없는 글은 할인율 없이 가격·혜택만 씁니다.
   - `.top-offer-btn`: 문구 `오늘 가격·후기 자세히 보기 →`, `target="_blank" rel="nofollow sponsored noopener"`, `onclick="gtag('event','buy_click',{product:'{slug}',link_url:this.href,position:'top'});"`
 
 ## 지금 들어 있는 값 (2026-12-25 확인 기준)

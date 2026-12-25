@@ -255,6 +255,7 @@ a.card-media:focus-visible,
 .card-title a:focus-visible,
 .back-link:focus-visible,
 .buy-cta:focus-visible,
+.top-offer-btn:focus-visible,
 .more-card:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
@@ -733,6 +734,63 @@ a.card-media:active img { transform: scale(1.03); }
 }
 
 .post-hook p + p { margin-top: 4px; }
+
+/* ---------- 상단 구매 포인트 + CTA ---------- */
+
+.top-offer {
+  margin: 24px 0 0;
+  padding: 15px 16px 16px;
+  border: 1px solid #F3D6C4;
+  border-radius: 18px;
+  background: linear-gradient(180deg, #FFF9F2 0%, #FFF3E8 100%);
+}
+
+.top-offer-copy {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 820;
+  line-height: 1.45;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  word-break: keep-all;
+}
+
+.top-offer-deal {
+  margin: 8px 0 0;
+  font-size: 12.5px;
+  font-weight: 620;
+  line-height: 1.55;
+  letter-spacing: -0.01em;
+  color: var(--ink-2);
+}
+
+.top-offer-off { font-weight: 800; color: var(--accent-dark); }
+.top-offer-price { font-weight: 800; color: var(--ink); }
+.top-offer-was { margin-left: 2px; font-weight: 560; color: var(--muted); }
+.top-offer-extra { color: var(--ink-2); }
+
+.top-offer-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  min-height: 50px;
+  margin-top: 12px;
+  padding: 0 12px;
+  border-radius: 14px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  box-shadow: 0 8px 18px rgba(232, 67, 46, .24);
+  transition: background .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+
+.top-offer-btn:hover { background: var(--accent-dark); box-shadow: 0 10px 22px rgba(232, 67, 46, .3); }
+.top-offer-btn:active { transform: translateY(1px); }
 
 .post-photo { margin: 26px 0 0; }
 
@@ -1288,6 +1346,11 @@ a.card-media:active img { transform: scale(1.03); }
   .post-title { font-size: 23px; margin-top: 10px; }
   .post-hook { margin-top: 18px; padding-left: 13px; border-left-width: 3px; }
   .post-hook p { font-size: 20.5px; }
+
+  .top-offer { margin-top: 18px; padding: 14px 14px 14px; border-radius: 16px; }
+  .top-offer-copy { font-size: 16px; }
+  .top-offer-deal { font-size: 12px; }
+  .top-offer-btn { min-height: 50px; font-size: 15.5px; }
 
   .post-photo { margin-top: 22px; }
   .post-photo img { border-radius: 14px; }

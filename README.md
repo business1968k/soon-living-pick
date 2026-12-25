@@ -8,8 +8,8 @@
 
 ```
 site/
-├── index.html              # 메인 (상품 카드 31개 + 카테고리 필터·정렬 + 푸터 고지)
-├── posts/                  # 개별 블로그 글 페이지 31편
+├── index.html              # 메인 (상품 카드 32개 + 카테고리 필터·정렬 + 푸터 고지)
+├── posts/                  # 개별 블로그 글 페이지 32편
 │   ├── hetras-diffuser.html      # 헤트라스 프리미엄 대용량 디퓨저 500ml×3
 │   ├── duplex-humidifier.html    # 듀플렉스 무드등 초음파 통세척 가습기 3.5L
 │   ├── jmw-dryer.html            # JMW M5001A PLUS PRO 헤어 드라이기
@@ -40,7 +40,8 @@ site/
 │   ├── catchwell-cx-pro-magic-tower-n.html # 캐치웰 무선 청소기 자동먼지비움 CX PRO 매직타워 N
 │   ├── shinil-square-surround-heater.html # 신일 스퀘어 서라운드 하이라이트 전기히터
 │   ├── dreame-l40s-pro-ultra.html # 드리미 L40s Pro Ultra 로봇청소기 (링크프라이스)
-│   └── duplex-dehumidifier-d11.html # 듀플렉스 저소음 공기정화 제습기 11L D11
+│   ├── duplex-dehumidifier-d11.html # 듀플렉스 저소음 공기정화 제습기 11L D11
+│   └── cuckoo-bidet-cbt-g1032mw.html # 쿠쿠 인스퓨어 EASY 필터 비데 CBT-G1032MW (링크프라이스)
 ├── assets/
 │   ├── style.css           # 메인 + 글 페이지 디자인 (모바일 우선 반응형)
 │   ├── app.js              # 메인 카테고리 필터 · 정렬(추천순/할인율순)
@@ -76,9 +77,10 @@ site/
 │   ├── shinil-square-surround-heater.jpg # (일렉프라자 대표 이미지 → 1200×1200)
 │   ├── dreame-l40s-pro-ultra.jpg # (G마켓 대표 이미지 → 1200×1200)
 │   ├── duplex-dehumidifier-d11.jpg # (듀플렉스 브랜드스토어 대표 이미지 → 1200×1200)
+│   ├── cuckoo-bidet-cbt-g1032mw.jpg # (롯데ON 상품 이미지 → 1200×1200)
 │   └── posts/{slug}/       # 글 페이지용 사진 (1200×1200, img1.jpg~)
 ├── robots.txt              # 크롤링 허용 + sitemap 위치
-├── sitemap.xml             # 메인 + 글 31편 URL
+├── sitemap.xml             # 메인 + 글 32편 URL
 └── README.md
 ```
 
@@ -89,7 +91,7 @@ site/
 1. 상단 내비게이션 `← 쑨의 리빙픽 전체 보기`
 2. 카테고리 태그 · 제목 · 평점·리뷰·배송 요약
 3. 30px급 공감 훅 2줄
-4. **상단 구매 포인트 + CTA** (`aside.top-offer`): 핵심 카피 한 줄 + 작은 가격·혜택 줄 + `오늘 가격·후기 자세히 보기 →` 버튼(하단 `buy-cta`와 같은 제휴 링크, `buy_click` `position:'top'`)
+4. **상단 구매 포인트 + CTA** (`aside.top-offer`): 핵심 카피 한 줄 + 작은 가격·혜택 줄 + `자세한 스펙·오늘 가격 보러 가기 →` 버튼(하단 `buy-cta`와 같은 제휴 링크, `buy_click` `position:'top'`)
 5. 제품 사진 5~6장 + 사진마다 짧은 설득 카피(포인트 한 줄 + 본문 1~2줄)
 6. 한 줄 정리(✅ 3개) + 솔직 체크
 7. 맨 아래 오늘(2026-12-18) 기준 가격·쿠폰·배송 + `최저가 보기 ↗` 제휴 링크 **1개**
@@ -124,7 +126,7 @@ SEO용으로 페이지마다 `<title>`, `<meta name="description">`, `canonical`
 - `aside.top-offer`는 `div.post-hook` 바로 아래, 첫 번째 `figure.post-photo` 위에 둡니다.
   - `.top-offer-copy`: 글에서 검증한 고민 해결·체감 변화 한 줄. 할인율·가격을 메인 타이틀처럼 크게 외치지 않습니다.
   - `.top-offer-deal`: `45% 할인 · 704,000원` + `무료배송`·적립 같은 혜택을 **작고 깔끔한 보조 한 줄**로. 실제 값만 쓰고 과장·가짜 마감 카운트다운은 금지. 할인 없는 글은 할인율 없이 가격·혜택만 씁니다.
-  - `.top-offer-btn`: 문구 `오늘 가격·후기 자세히 보기 →`, `target="_blank" rel="nofollow sponsored noopener"`, `onclick="gtag('event','buy_click',{product:'{slug}',link_url:this.href,position:'top'});"`
+  - `.top-offer-btn`: 문구 `자세한 스펙·오늘 가격 보러 가기 →`, `target="_blank" rel="nofollow sponsored noopener"`, `onclick="gtag('event','buy_click',{product:'{slug}',link_url:this.href,position:'top'});"`
 
 ## 지금 들어 있는 값 (2026-12-25 확인 기준)
 
@@ -161,8 +163,9 @@ SEO용으로 페이지마다 `<title>`, `<meta name="description">`, `canonical`
 | 신일 스퀘어 서라운드 하이라이트 전기히터 | `posts/shinil-square-surround-heater.html` | 계절가전 | 213,000 → 149,000원 | 30% | 무료배송(제주·도서 5,000원) · 내일 12.26(토) 도착 · 전용 보관커버 100% 증정 · 12개월 무이자 · 최대 적립 26,500원 | 242 · 4.76 |
 | 드리미 L40s Pro Ultra 로봇청소기 (링크프라이스) | `posts/dreame-l40s-pro-ultra.html` | 생활·청소가전 | 1,290,000 → 704,000원 | 45% | 무료배송 · CJ택배 · 하나카드 최대 1,500원 할인 시 702,500원 · 무이자 최대 12개월 · 최대 적립 34,160원 · 베이스 양옆 5cm·전면 1m 여유 · 직배수 키트 별도 | 186 · 4.6 |
 | 듀플렉스 저소음 공기정화 제습기 11L D11 | `posts/duplex-dehumidifier-d11.html` | 계절가전 | 198,000 → 118,000원 | 40% | 앱 첫 구매 10% 쿠폰(최대 3,000원) 시 115,000원(12/25까지) · 무료배송(제주·도서 3,000원) · 평균 2일 이내 도착 · 최대 적립 19,500원 · 최대 12개월 무이자 | 6,967 · 4.83 |
+| 쿠쿠 인스퓨어 EASY 필터 비데 CBT-G1032MW (링크프라이스) | `posts/cuckoo-bidet-cbt-g1032mw.html` | 생활·청소가전 | 240,000 → 223,440원 | 7% | 쿠폰가 223,440원(2% 할인 235,200원→쿠폰) · 삼성페이 롯데카드 시 207,800원 · 무료배송(12/30 도착 80%) · 셀프설치 · 필터 2개 포함 · 1일 최대 1개 | 113 · 4.7 |
 
-추천순 점수(평점 × ln 리뷰 수): 디퓨저 54.33 → 데스커 컴퓨터 책상 2.0 50.64 → 데스커 600폭 깊은 수납 책장 6단 42.46 → 한경희 침구청소기 49.23 → 가습기 48.33 → 드라이기 47.55 → 퓨어썸 컬러 필터 샤워기 47.23 → 스팀다리미 46.04 → 음식물처리기 44.95 → 테팔 매직핸즈 프라이팬 3종 42.64 → 에어프라이어 42.29 → LG 프라엘 써마샷 얼티밋 41.64 → 탄소매트 41.33 → 샥즈 오픈런 프로 2 41.15 → 미니건조기 39.94 → 바자르 극세사 차렵이불 39.11 → 청소기 38.79 → 김치냉장고 35.72 → 마샬 액튼 III 30.52 → 삼성 큐브 무풍 공기청정기 30평형 23.82 → 아이패드 에어 5세대 M1 리퍼 26.18 → 레노버 ThinkPad E14 Gen 7 19.20 → LG 코드제로 A5 15.31 → 테팔 써모 프로텍트 1.5L 전기포트 42.50 → 삼성 AI 건조기 21kg 39.60 → 조지루시 가열식 살균 가습기 3.1L 25.18 → 쿠쿠 6인용 IH전기압력밥솥 35.93 캐치웰 CX PRO 매직타워 N 47.80 → 신일 스퀘어 서라운드 하이라이트 전기히터 26.13 → 드리미 L40s Pro Ultra 로봇청소기 24.04 → 듀플렉스 제습기 11L D11 42.74.
+추천순 점수(평점 × ln 리뷰 수): 디퓨저 54.33 → 데스커 컴퓨터 책상 2.0 50.64 → 데스커 600폭 깊은 수납 책장 6단 42.46 → 한경희 침구청소기 49.23 → 가습기 48.33 → 드라이기 47.55 → 퓨어썸 컬러 필터 샤워기 47.23 → 스팀다리미 46.04 → 음식물처리기 44.95 → 테팔 매직핸즈 프라이팬 3종 42.64 → 에어프라이어 42.29 → LG 프라엘 써마샷 얼티밋 41.64 → 탄소매트 41.33 → 샥즈 오픈런 프로 2 41.15 → 미니건조기 39.94 → 바자르 극세사 차렵이불 39.11 → 청소기 38.79 → 김치냉장고 35.72 → 마샬 액튼 III 30.52 → 삼성 큐브 무풍 공기청정기 30평형 23.82 → 아이패드 에어 5세대 M1 리퍼 26.18 → 레노버 ThinkPad E14 Gen 7 19.20 → LG 코드제로 A5 15.31 → 테팔 써모 프로텍트 1.5L 전기포트 42.50 → 삼성 AI 건조기 21kg 39.60 → 조지루시 가열식 살균 가습기 3.1L 25.18 → 쿠쿠 6인용 IH전기압력밥솥 35.93 캐치웰 CX PRO 매직타워 N 47.80 → 신일 스퀘어 서라운드 하이라이트 전기히터 26.13 → 드리미 L40s Pro Ultra 로봇청소기 24.04 → 듀플렉스 제습기 11L D11 42.74 → 쿠쿠 인스퓨어 비데 CBT-G1032MW 22.22.
 
 가격·쿠폰은 확인 시점 값입니다. 쿠폰 기한이 지나면 `index.html` 카드·각 글 페이지 `post-buy` 블록·푸터의
 기준일("가격·쿠폰은 2026년 12월 25일 기준 확인값이에요")을 함께 고쳐 주세요.
@@ -202,6 +205,7 @@ SEO용으로 페이지마다 `<title>`, `<meta name="description">`, `canonical`
 | 신일 스퀘어 서라운드 하이라이트 전기히터 | https://naver.me/FjmA8iEa |
 | 드리미 L40s Pro Ultra 로봇청소기 (링크프라이스) | https://lpweb.kr/click.php?m=gmarket&a=A100712587&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4408014464 |
 | 듀플렉스 제습기 11L D11 | https://naver.me/GDQhnmRq |
+| 쿠쿠 인스퓨어 EASY 필터 비데 CBT-G1032MW (링크프라이스) | https://lpweb.kr/click.php?m=lotteon&a=A100712587&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO1534661729 |
 
 ## 올리는 법
 

@@ -59,7 +59,7 @@
             <button type="button" class="chip" data-filter="digital" aria-pressed="false">디지털</button>
           </div>
           <div class="tools">
-            <p class="result-count" id="resultCount" aria-live="polite">42개 상품</p>
+            <p class="result-count" id="resultCount" aria-live="polite">43개 상품</p>
             <div class="sorts" role="group" aria-label="정렬">
               <button type="button" class="sort-btn is-active" data-sort="pick" aria-pressed="true" title="평점과 리뷰 수를 함께 본 추천 순서">추천순</button>
               <button type="button" class="sort-btn" data-sort="discount" aria-pressed="false" title="할인율이 높은 순">할인율순</button>
@@ -74,6 +74,42 @@
     <h2 class="sr-only" id="catalogTitle">할인 상품 목록</h2>
 
     <div class="grid" id="grid">
+
+      <!-- 식스비 듀얼케어 음파전동칫솔 · 20% · 추천점수 4.77 × ln(15,173) = 45.92 -->
+      <article class="card" data-id="sixbee-dualcare-toothbrush" data-category="beauty" data-discount="20" data-score="45.92">
+        <a class="card-media" href="./posts/sixbee-dualcare-toothbrush.html" aria-label="식스비 음파 전동칫솔, 20% 3만원대 — 진동 vs 부드러움? — 글 보기">
+          <img src="assets/sixbee-dualcare-toothbrush.jpg" alt="식스비 듀얼케어 음파전동칫솔 화이트·블랙·인디핑크 3색" width="1200" height="1200">
+          <span class="badge">20% OFF</span>
+          <span class="cat-tag">뷰티가전</span>
+          <span class="media-cta" aria-hidden="true">글 보기 →</span>
+        </a>
+        <div class="card-body">
+          <p class="meta">
+            <span class="rating">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.86 5.8 6.4.93-4.63 4.51 1.09 6.37L12 17.2l-5.72 3.01 1.09-6.37L2.74 9.33l6.4-.93z"/></svg>
+              <span>4.77</span>
+            </span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span>리뷰 15,173</span>
+          </p>
+          <h2 class="card-title"><a href="./posts/sixbee-dualcare-toothbrush.html">식스비 음파 전동칫솔, 20% 3만원대 — 진동 vs 부드러움?</a></h2>
+          <p class="point">5모드×3단계 강도·7종 교체 헤드·분당 46,000회·2분 양치 가이드 — 정가 49,800원 → 20% 할인 39,800원 · 무료배송</p>
+          <div class="price-block">
+            <div class="price-row">
+              <span class="discount">20%</span>
+              <span class="price">39,800<small>원</small></span>
+              <del class="original">49,800원</del>
+            </div>
+            <p class="coupon">최대 적립 6,420원 · 멤버십 5% 추가 1,592원 · 지금 결제 시 12.28.(월) 발송 · 12.30.(수) 도착 확률 98%</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-detail" href="./posts/sixbee-dualcare-toothbrush.html">자세히 보기</a>
+            <a class="btn btn-buy" href="https://naver.me/GDQM5CxR" target="_blank" rel="noopener" onclick="gtag('event','buy_click',{product:'sixbee-dualcare-toothbrush',link_url:this.href});">최저가 보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
 
       <!-- 쿠쿠 본사직영 20L 전자레인지 CMW-A201DW · 쿠폰가 46% · 추천점수 4.6 × ln(4,080) = 38.24 -->
       <article class="card" data-id="cuckoo-20l-microwave-cmw-a201dw" data-category="kitchen" data-discount="46" data-score="38.24">

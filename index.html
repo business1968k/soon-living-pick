@@ -59,7 +59,7 @@
             <button type="button" class="chip" data-filter="digital" aria-pressed="false">디지털</button>
           </div>
           <div class="tools">
-            <p class="result-count" id="resultCount" aria-live="polite">55개 상품</p>
+            <p class="result-count" id="resultCount" aria-live="polite">56개 상품</p>
             <div class="sorts" role="group" aria-label="정렬">
               <button type="button" class="sort-btn is-active" data-sort="pick" aria-pressed="true" title="평점과 리뷰 수를 함께 본 추천 순서">추천순</button>
               <button type="button" class="sort-btn" data-sort="discount" aria-pressed="false" title="할인율이 높은 순">할인율순</button>
@@ -74,6 +74,42 @@
     <h2 class="sr-only" id="catalogTitle">할인 상품 목록</h2>
 
     <div class="grid" id="grid">
+
+      <!-- [정보·비교] 전자레인지 vs 에어프라이어 · 쿠쿠 46% · 추천점수 4.69 × ln(12,466) = 44.23 -->
+      <article class="card" data-id="microwave-vs-airfryer" data-category="kitchen" data-discount="46" data-score="44.23">
+        <a class="card-media" href="./posts/microwave-vs-airfryer.html" aria-label="전자레인지 vs 에어프라이어, 퇴근 후 뭐가 편할까 — 글 보기">
+          <img src="assets/microwave-vs-airfryer.jpg" alt="20L 전자레인지에 들어간 피자(왼쪽)와 3단으로 굽는 보아르 오븐 에어프라이어(오른쪽) 비교" width="1200" height="1200">
+          <span class="badge">정보·비교</span>
+          <span class="cat-tag">주방가전</span>
+          <span class="media-cta" aria-hidden="true">글 보기 →</span>
+        </a>
+        <div class="card-body">
+          <p class="meta">
+            <span class="rating">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.86 5.8 6.4.93-4.63 4.51 1.09 6.37L12 17.2l-5.72 3.01 1.09-6.37L2.74 9.33l6.4-.93z"/></svg>
+              <span>4.69</span>
+            </span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span>리뷰 12,466</span>
+          </p>
+          <h2 class="card-title"><a href="./posts/microwave-vs-airfryer.html">전자레인지 vs 에어프라이어, 퇴근 후 뭐가 편할까</a></h2>
+          <p class="point">데우기·해동은 쿠쿠 20L 전자레인지(5단계·최대 35분) · 굽기는 보아르 23L 오븐 에어프라이어(상하 6열선·3단) — 52,820원 / 129,000원</p>
+          <div class="price-block">
+            <div class="price-row">
+              <span class="discount">46%</span>
+              <span class="price">52,820<small>원</small></span>
+              <del class="original">99,000원</del>
+            </div>
+            <p class="coupon">쿠쿠 52,820원(46%) · 보아르 129,000원(18%) · 둘 다 무료배송 · 2026-12-30 확인</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-detail" href="./posts/microwave-vs-airfryer.html">자세히 보기</a>
+            <a class="btn btn-buy" href="https://lpweb.kr/click.php?m=auction&amp;a=A100712587&amp;l=9999&amp;l_cd1=3&amp;l_cd2=0&amp;tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3Fitemno%3DD235174570" target="_blank" rel="noopener" onclick="gtag('event','buy_click',{product:'microwave-vs-airfryer',link_url:this.href});">최저가 보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
 
       <!-- 더플레오 코지 니트극세사 베딩세트(SK) · 15% · 추천점수 4.8 × ln(3,215) = 38.76 -->
       <article class="card" data-id="thepleo-cozy-knit-fleece-bedding-set" data-category="living" data-discount="15" data-score="38.76">

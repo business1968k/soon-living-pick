@@ -59,7 +59,7 @@
             <button type="button" class="chip" data-filter="digital" aria-pressed="false">디지털</button>
           </div>
           <div class="tools">
-            <p class="result-count" id="resultCount" aria-live="polite">57개 상품</p>
+            <p class="result-count" id="resultCount" aria-live="polite">58개 상품</p>
             <div class="sorts" role="group" aria-label="정렬">
               <button type="button" class="sort-btn is-active" data-sort="pick" aria-pressed="true" title="평점과 리뷰 수를 함께 본 추천 순서">추천순</button>
               <button type="button" class="sort-btn" data-sort="discount" aria-pressed="false" title="할인율이 높은 순">할인율순</button>
@@ -74,6 +74,42 @@
     <h2 class="sr-only" id="catalogTitle">할인 상품 목록</h2>
 
     <div class="grid" id="grid">
+
+      <!-- [정보·비교] 전자동 vs 캡슐 커피머신 · 필립스 40% · 추천점수 4.78 × ln(10,198) = 44.12 -->
+      <article class="card" data-id="bean-to-cup-vs-capsule-coffee" data-category="kitchen" data-discount="40" data-score="44.12">
+        <a class="card-media" href="./posts/bean-to-cup-vs-capsule-coffee.html" aria-label="전자동 vs 캡슐 커피머신, 한 잔 값 뭐가 다를까 — 글 보기">
+          <img src="assets/bean-to-cup-vs-capsule-coffee.jpg" alt="필립스 1200 라떼클래식 전자동 커피머신(왼쪽)과 네스프레소 버츄오 팝 캡슐 커피머신(오른쪽) 비교" width="1200" height="1200">
+          <span class="badge">정보·비교</span>
+          <span class="cat-tag">주방가전</span>
+          <span class="media-cta" aria-hidden="true">글 보기 →</span>
+        </a>
+        <div class="card-body">
+          <p class="meta">
+            <span class="rating">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.86 5.8 6.4.93-4.63 4.51 1.09 6.37L12 17.2l-5.72 3.01 1.09-6.37L2.74 9.33l6.4-.93z"/></svg>
+              <span>4.78</span>
+            </span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span>리뷰 10,198</span>
+          </p>
+          <h2 class="card-title"><a href="./posts/bean-to-cup-vs-capsule-coffee.html">전자동 vs 캡슐 커피머신, 한 잔 값 뭐가 다를까</a></h2>
+          <p class="point">한 잔 약 290원(원두 1샷 10g) vs 1,000~1,150원(버츄오 캡슐) · 세척·크기·라떼 비교 — 369,000원 / 84,000원</p>
+          <div class="price-block">
+            <div class="price-row">
+              <span class="discount">40%</span>
+              <span class="price">369,000<small>원</small></span>
+              <del class="original">620,000원</del>
+            </div>
+            <p class="coupon">필립스 369,000원(40%) · 버츄오 팝 84,000원(9%) · 둘 다 무료배송 · 2026-12-30 확인</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-detail" href="./posts/bean-to-cup-vs-capsule-coffee.html">자세히 보기</a>
+            <a class="btn btn-buy" href="https://naver.me/IDksrXih" target="_blank" rel="nofollow sponsored noopener" onclick="gtag('event','buy_click',{product:'bean-to-cup-vs-capsule-coffee',link_url:this.href});">최저가 보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
 
       <!-- LG전자 디오스 3구 인덕션 빌트인 BEI3QRBLE · 36% · 추천점수 4.8 × ln(154) = 24.18 -->
       <article class="card" data-id="lg-diode-3burner-induction-bei3qrble" data-category="kitchen" data-discount="36" data-score="24.18">

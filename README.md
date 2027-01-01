@@ -142,7 +142,7 @@ site/
 │   ├── komodo-living-box-s28l.jpg # (29CM 공식 갤러리 정면 오픈 컷 → 1200×1200)
 │   ├── viewhouse-thermal-curtain.jpg # (뷰하우스 공식 상세 갤러리 거실 컷 크롭 → 1200×1200)
 │   ├── samsung-drum-washer-wf21t6000kw.jpg # (하이마트 상품 이미지 + 다나와 갤러리 → 1200×1200)
-│   ├── make-vs-zapier-vs-n8n.jpg # (직접 제작 카드 img1 → 1200×1200)
+│   ├── make-vs-zapier-vs-n8n.jpg # (직접 제작 전용 썸네일 · 상단 배지 자리 비움 → 1200×1200)
 │   └── posts/{slug}/       # 글 페이지용 사진 (1200×1200, img1.jpg~)
 ├── robots.txt              # 크롤링 허용 + sitemap 위치
 ├── sitemap.xml             # 메인 + 글 68편 URL

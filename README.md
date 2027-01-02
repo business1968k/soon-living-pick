@@ -8,8 +8,8 @@
 
 ```
 site/
-├── index.html              # 메인 (상품 카드 69개 + 카테고리 필터·정렬 + 푸터 고지)
-├── posts/                  # 개별 블로그 글 페이지 69편
+├── index.html              # 메인 (상품 카드 70개 + 카테고리 필터·정렬 + 푸터 고지)
+├── posts/                  # 개별 블로그 글 페이지 70편
 │   ├── hetras-diffuser.html      # 헤트라스 프리미엄 대용량 디퓨저 500ml×3
 │   ├── duplex-humidifier.html    # 듀플렉스 무드등 초음파 통세척 가습기 3.5L
 │   ├── jmw-dryer.html            # JMW M5001A PLUS PRO 헤어 드라이기
@@ -75,6 +75,7 @@ site/
 │   └── samsung-drum-washer-wf21t6000kw.html # 삼성 그랑데 드럼세탁기 WF21T6000KW 21kg (링크프라이스 · 롯데하이마트)
 │   └── make-vs-zapier-vs-n8n.html # [PC·IT·AI] Make vs Zapier vs n8n, 1인 사업자 자동화 어디부터 시작할까 (정보·비교 · 제휴 링크 없음)
 │   └── cuckoo-inspure-heritage-air-purifier.html # 쿠쿠 인스퓨어 헤리티지 28평형 공기청정기 AC-28AHNL20FNW (계절가전)
+│   └── lg-general-fridge-b502w33.html # LG 일반냉장고 B502W33 507L 화이트 (주방가전 · 링크프라이스 · 이마트몰)
 ├── assets/
 │   ├── style.css           # 메인 + 글 페이지 디자인 (모바일 우선 반응형)
 │   ├── app.js              # 메인 카테고리 필터 · 정렬(추천순/할인율순)
@@ -145,6 +146,7 @@ site/
 │   ├── samsung-drum-washer-wf21t6000kw.jpg # (하이마트 상품 이미지 + 다나와 갤러리 → 1200×1200)
 │   ├── make-vs-zapier-vs-n8n.jpg # (직접 제작 전용 썸네일 · 상단 배지 자리 비움 → 1200×1200)
 │   ├── cuckoo-inspure-heritage-air-purifier.jpg # (쿠쿠 공식몰 대표 이미지 → 1200×1200)
+│   ├── lg-general-fridge-b502w33.jpg # (이마트몰 LG전자 직영 갤러리 i2 → 1200×1200)
 │   └── posts/{slug}/       # 글 페이지용 사진 (1200×1200, img1.jpg~)
 ├── robots.txt              # 크롤링 허용 + sitemap 위치
 ├── sitemap.xml             # 메인 + 글 69편 URL

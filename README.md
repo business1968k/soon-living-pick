@@ -8,8 +8,8 @@
 
 ```
 site/
-├── index.html              # 메인 (상품 카드 72개 + 카테고리 필터·정렬 + 푸터 고지)
-├── posts/                  # 개별 블로그 글 페이지 72편
+├── index.html              # 메인 (상품 카드 73개 + 카테고리 필터·정렬 + 푸터 고지)
+├── posts/                  # 개별 블로그 글 페이지 73편
 │   ├── hetras-diffuser.html      # 헤트라스 프리미엄 대용량 디퓨저 500ml×3
 │   ├── duplex-humidifier.html    # 듀플렉스 무드등 초음파 통세척 가습기 3.5L
 │   ├── jmw-dryer.html            # JMW M5001A PLUS PRO 헤어 드라이기
@@ -74,6 +74,7 @@ site/
 │   └── viewhouse-thermal-curtain.html # 뷰하우스 방한 암막커튼 (링크프라이스 · 11번가)
 │   └── samsung-drum-washer-wf21t6000kw.html # 삼성 그랑데 드럼세탁기 WF21T6000KW 21kg (링크프라이스 · 롯데하이마트)
 │   └── make-vs-zapier-vs-n8n.html # [PC·IT·AI] Make vs Zapier vs n8n, 1인 사업자 자동화 어디부터 시작할까 (정보·비교 · 제휴 링크 없음)
+│   └── ai-pc-40-tops-memory-bandwidth.html # [PC·IT·AI] AI PC 40 TOPS 의미, 로컬 LLM 병목은 램 대역폭 (정보·비교 · 제휴 링크 없음)
 │   └── cuckoo-inspure-heritage-air-purifier.html # 쿠쿠 인스퓨어 헤리티지 28평형 공기청정기 AC-28AHNL20FNW (계절가전)
 │   └── lg-general-fridge-b502w33.html # LG 일반냉장고 B502W33 507L 화이트 (주방가전 · 링크프라이스 · 이마트몰)
 │   └── heated-humidifier-citric-acid.html # [정보·비교] 가열식 가습기 구연산 세척법, 락스랑 섞지 마세요 (계절가전 · 정보·비교형 9편째)
@@ -147,13 +148,14 @@ site/
 │   ├── viewhouse-thermal-curtain.jpg # (뷰하우스 공식 상세 갤러리 거실 컷 크롭 → 1200×1200)
 │   ├── samsung-drum-washer-wf21t6000kw.jpg # (하이마트 상품 이미지 + 다나와 갤러리 → 1200×1200)
 │   ├── make-vs-zapier-vs-n8n.jpg # (직접 제작 전용 썸네일 · 상단 배지 자리 비움 → 1200×1200)
+│   ├── ai-pc-40-tops-memory-bandwidth.jpg # (직접 제작 전용 썸네일 · 상단 배지 자리 비움 → 1200×1200)
 │   ├── cuckoo-inspure-heritage-air-purifier.jpg # (쿠쿠 공식몰 대표 이미지 → 1200×1200)
 │   ├── lg-general-fridge-b502w33.jpg # (이마트몰 LG전자 직영 갤러리 i2 → 1200×1200)
 │   ├── heated-humidifier-citric-acid.jpg # (조지루시 img1 + 듀플렉스 img5 좌우 2분할 → 1200×1200)
 │   ├── magicpure-sink-water-purifier.jpg # (롯데홈쇼핑 상세 37 싱크대 설치 컷 크롭 → 1200×1200)
 │   └── posts/{slug}/       # 글 페이지용 사진 (1200×1200, img1.jpg~)
 ├── robots.txt              # 크롤링 허용 + sitemap 위치
-├── sitemap.xml             # 메인 + 글 72편 URL
+├── sitemap.xml             # 메인 + 글 73편 URL
 └── README.md
 ```
 
@@ -270,6 +272,7 @@ SEO용으로 페이지마다 `<title>`, `<meta name="description">`, `canonical`
 | 뷰하우스 방한 암막커튼 (제목: 뷰하우스 방한 암막커튼, 11% 3만원대 이중 보온) | `posts/viewhouse-thermal-curtain.html` | 생활용품 | 36,000 → 31,800원~ | 11% | 쿠폰 시 최대 16% 30,210원~ · 1월 쿠폰 20,000원 받기 표시 · 무료배송(롯데택배) · 1/5(화) 이내 도착 예정 · 최대 16개월 무이자 · 최대 적립 2,078P · 고주파 압착 마이크로 화이버 솜 · 보온율 65.5%·60.3%(FITI) · 자외선 차단 UV-A 99%대·UV-B 99%대 · 발수 코팅 · 색상 9종(기본 7색 31,800원~, 심플리본·레인보우도트 33,800원~) · 사이즈 중형 145×240 / 대형 225×240 / 특대형 265×240cm 1장 · 구성 커튼 1장+후사고리+커튼끈 · 폴리에스터 100% · 중형 1.4~1.8kg · 아일렛(봉 25mm 권장)·듀얼핀(핀 14/20/24개) · 30℃ 약하게 세탁 | 557 · 4.6 |
 | 삼성 그랑데 드럼세탁기 WF21T6000KW 21kg (제목: 삼성 드럼세탁기 21kg, 카드가 69만원대 23% 정리) | `posts/samsung-drum-washer-wf21t6000kw.html` | 생활·청소가전 | 905,000 → 825,000원 | 8% | 카드/페이 즉시할인(삼성·현대 16%·롯데·카카오페이 15%·네이버페이 13%) 시 최대혜택가 693,000원 · 무료배송(도서산간 추가) · 12개월 무이자 · 버블워시 · 초강력 워터샷 · 무세제통세척+ · 삶음 99.9% 살균(Intertek) · 21kg · 1등급 · 686×984×796mm · 92kg · 리뷰 201 · 평점 4.7 · 6,580명 선택 | 201 · 4.7 |
 | [PC·IT·AI] Make vs Zapier vs n8n, 1인 사업자 자동화 어디부터 시작할까 | `posts/make-vs-zapier-vs-n8n.html` | PC·IT·AI | 정보·비교(제휴 링크 없음) | 0% | Zapier task(성공 액션) · Make credit(모듈 실행) · n8n execution(워크플로 1회) · 2027-01-01 공식 가격: Free 100 tasks / 1,000 credits / Community 셀프호스팅 무료 · 최저 유료 Make Core $9·Zapier Professional $19.99·n8n Starter €20(연간 결제 월) · 폴링·스케줄 함정 · 사진 6장 직접 제작 카드 | — |
+| [PC·IT·AI] AI PC 40 TOPS 의미, 로컬 LLM 병목은 램 대역폭 | `posts/ai-pc-40-tops-memory-bandwidth.html` | PC·IT·AI | 정보·비교(제휴 링크 없음) | 0% | Microsoft Copilot+ PC 최소 기준: NPU 40+ TOPS · 램 16GB DDR5/LPDDR5 · SSD 256GB SSD/UFS (해당 칩: AMD 라이젠 AI 300·400 / Intel 코어 울트라 200V·300V / 스냅드래곤 X) · TOPS=1초에 1조 번 연산, 제조사 '최대·INT8' · Intel 200V NPU 최대 48 TOPS(플랫폼 120), Series 3 50 TOPS(LPDDR5X-9600), 200S 데스크톱 NPU 13 TOPS · AMD 라이젠 AI 300 50 TOPS(LPDDR5X-8000), 400 60 TOPS, AI Max+ 395 50 TOPS·256비트 256 GB/s · Snapdragon X Elite 45 TOPS 135 GB/s, X2 Elite Extreme 80 TOPS 228 GB/s · Apple M4 38 TOPS 120 GB/s, M4 Pro 273 GB/s, M4 Max 546 GB/s · 토큰 생성 상한 ≈ 램 대역폭 ÷ 모델 크기 (Arm Learning Paths, llama.cpp decode) · llama3.1:8b Q4_K_M 4.9GB → 120 GB/s 약 24토큰/초, 256 GB/s 약 52토큰/초(이론) · Ollama 하드웨어 지원 문서에 NPU 없음(NVIDIA·AMD Radeon·Apple Metal·Vulkan) · 사진 6장 직접 제작 카드 | — |
 | 쿠쿠 인스퓨어 헤리티지 공기청정기 28평형 AC-28AHNL20FNW (제목: 쿠쿠 인스퓨어 헤리티지 공기청정기, 32% 50만원대 정리) | `posts/cuckoo-inspure-heritage-air-purifier.html` | 계절가전 | 759,000 → 509,000원 | 32% | 무료배송 · 1/2(토) 오늘 도착(결제 마감 전) · 알림동의 쿠폰 1,000원 · 최대 적립 28,645원(멤버십 시 최대 92,991원) · 1인 3개 · 판매자 쿠쿠전자 · 옵션 어스웜화이트 / IoT 화이트(+110,000원) · 93㎡(28평) · BLDC 모터·멀티블레이드 팬 · 최저소음 21dB(취침모드) · 4단계 토탈케어 필터(프리필터+0.01㎛ 99.999% 집진·탈취, 기능성 필터 별매·CA 인증) · PM1.0/2.5/10·TVOC 센서 · 8단계 청정도 표시 · 환기 알림 · 히든 디스플레이 · 3단계 무드램프 · 이동식 바퀴 · 소비전력 75W · 에너지효율 2등급 · 320×350×880mm · 15kg | 4,934 · 4.86 |
 | [정보·비교] 가열식 가습기 구연산 세척법, 락스랑 섞지 마세요 | `posts/heated-humidifier-citric-acid.html` | 계절가전 | 조지루시 가열식 289,000원 · 듀플렉스 초음파 36,900 → 23,800원 (35%) | 35% | 조지루시 공식 FAQ: 식용 구연산 100% 30g · 최대 표시선 · '저소음 가열' 3초 · 약 1시간 30분 · 1~2주에 한 번 · 식으면 버리고 헹굼 / 르젠 설명서: 뜨거운 물+구연산 한 스푼·30분·끓이지 않기·환기 / LG전자 고객지원: 물 10L에 구연산 30g·30분~1시간 / 2011 정부 세척요령: 이틀마다 스펀지·주 1회 중성세제·3회 이상 헹굼·락스·산성 세제 금지 / 구연산+락스 = 염소가스(국립재난안전연구원 3.2ppm) · 제휴 링크 2개(조지루시·듀플렉스) | 151 · 5.0 (조지루시) / 23,117 · 4.81 (듀플렉스) |
 | 매직퓨어 싱크대 정수기 (제목: 매직퓨어 싱크대 정수기, 필터 3개 포함 99,000원) | `posts/magicpure-sink-water-purifier.html` | 주방가전 | 99,000원 (할인 표기 없음) | 0% | 삼성카드 5% 청구할인 시 94,050원 · 무료배송 · 무이자 최대 10개월 · 1/8(금) 도착 예정 · 본품(필터 1개 내장)+리필 필터 3개 · 코브라형/일반형(핸디형) 택1 · 유효정수량 500L · 평균 3~5개월 교체 · KC 위생안전기준 인증 KCW-2024-0116 · 만족도 88점 | 32 · 4.4 (88점) |

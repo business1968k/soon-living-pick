@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI PC 40 TOPS 의미, 로컬 LLM 병목은 램 대역폭 | 쑨의 리빙픽</title>
+  <meta name="description" content="AI PC 광고의 40 TOPS는 마이크로소프트 Copilot+ PC의 최소 기준이에요. NPU 40+ TOPS·램 16GB·SSD 256GB, TOPS의 '최대·INT8' 뜻, 로컬 LLM 토큰 생성이 램 대역폭 ÷ 모델 크기에 묶이는 이유를 각사 공식 스펙으로 정리했어요.">
+  <meta name="theme-color" content="#FBF6EE">
+  <link rel="canonical" href="https://business1968k.github.io/soon-living-pick/posts/ai-pc-40-tops-memory-bandwidth.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="쑨의 리빙픽">
+  <meta property="og:title" content="AI PC 40 TOPS 의미, 로컬 LLM 병목은 램 대역폭">
+  <meta property="og:description" content="40 TOPS는 윈도우 AI 기능의 문턱이에요. 로컬 LLM 토큰 생성 속도는 램 대역폭 ÷ 모델 크기가 정해요. 각사 공식 스펙으로 비교했어요.">
+  <meta property="og:image" content="https://business1968k.github.io/soon-living-pick/assets/ai-pc-40-tops-memory-bandwidth.jpg">
+  <meta property="og:url" content="https://business1968k.github.io/soon-living-pick/posts/ai-pc-40-tops-memory-bandwidth.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI PC 40 TOPS 의미, 로컬 LLM 병목은 램 대역폭">
+  <meta name="twitter:description" content="Copilot+ PC 최소 기준과 TOPS의 뜻, 그리고 로컬 LLM이 램 대역폭에 묶이는 이유.">
+  <meta name="twitter:image" content="https://business1968k.github.io/soon-living-pick/assets/ai-pc-40-tops-memory-bandwidth.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23FBF6EE'/%3E%3Cpath d='M5 15.2 16 6l11 9.2v9.3a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z' fill='%23E8432E'/%3E%3Cpath d='M16 21.9c-2.7-2.5-4.5-4.2-4.5-6.2a2.7 2.7 0 0 1 4.5-2 2.7 2.7 0 0 1 4.5 2c0 2-1.8 3.7-4.5 6.2z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="preload" href="../assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "AI PC 40 TOPS 의미, 로컬 LLM 병목은 램 대역폭", "description": "Copilot+ PC 최소 기준(NPU 40+ TOPS·램 16GB·SSD 256GB), TOPS의 최대·INT8 의미, 로컬 LLM 토큰 생성이 램 대역폭에 묶이는 이유와 칩별 NPU·메모리 대역폭 비교.", "image": "https://business1968k.github.io/soon-living-pick/assets/ai-pc-40-tops-memory-bandwidth.jpg", "datePublished": "2027-01-02", "dateModified": "2027-01-02", "author": {"@type": "Person", "name": "쑨"}, "publisher": {"@type": "Organization", "name": "쑨의 리빙픽"}, "mainEntityOfPage": "https://business1968k.github.io/soon-living-pick/posts/ai-pc-40-tops-memory-bandwidth.html"}</script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TM065BKWBT"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-TM065BKWBT');
+  </script>
+</head>
+<body class="post-page">
+  <header class="post-topbar">
+    <div class="wrap post-topbar-inner">
+      <a class="back-link" href="../index.html">← 쑨의 리빙픽 전체 보기</a>
+      <span class="update-badge" aria-label="2027년 1월 2일 기준"><span class="update-dot" aria-hidden="true"></span><span><strong>오늘 기준</strong> · 1.2</span></span>
+    </div>
+  </header>
+
+  <main class="post-main wrap">
+    <article class="post">
+      <header>
+        <span class="post-cat">PC·IT·AI</span>
+        <h1 class="post-title">AI PC 40 TOPS 의미, 로컬 LLM 병목은 램 대역폭</h1>
+        <p class="post-meta">
+          <span>2027.01.02 공식 스펙 기준</span>
+          <span class="sep" aria-hidden="true">·</span>
+          <span>AI PC·로컬 LLM</span>
+          <span class="sep" aria-hidden="true">·</span>
+          <span>2027.01.02</span>
+        </p>
+      </header>
+
+      <div class="post-hook">
+        <p>AI PC의 40 TOPS,</p>
+        <p>로컬 LLM 속도는</p>
+        <p>램 대역폭이 정해요</p>
+      </div>
+
+      <figure class="post-photo">
+        <img src="../assets/posts/ai-pc-40-tops-memory-bandwidth/img1.jpg" alt="Copilot+ PC 최소 기준 카드 — NPU 40 TOPS, 램 16GB DDR5/LPDDR5, 저장장치 256GB SSD/UFS" width="1200" height="1200" loading="eager">
+        <figcaption>
+          <p class="photo-point">40 TOPS는 윈도우 문턱이에요</p>
+          <div class="photo-copy">
+            <p>마이크로소프트가 정한 Copilot+ PC 최소 기준이에요.</p>
+            <p>NPU 40 TOPS, 램 16GB, SSD 256GB를 다 채워야 해요.</p>
+            <p>지금은 라이젠 AI 300·400, 코어 울트라 200V·300V, 스냅드래곤 X예요.</p>
+            <p><span class="hl">40 TOPS는 윈도우 AI 기능의 문턱이에요</span></p>
+          </div>
+        </figcaption>
+      </figure>
+      <figure class="post-photo">
+        <img src="../assets/posts/ai-pc-40-tops-memory-bandwidth/img2.jpg" alt="TOPS 뜻 설명 카드 — 40 TOPS는 1초에 40조 번 연산, 최대·INT8 기준" width="1200" height="1200" loading="lazy">
+        <figcaption>
+          <p class="photo-point">TOPS는 '최대' 연산량이에요</p>
+          <div class="photo-copy">
+            <p>TOPS는 1초에 1조 번 연산이에요. 40 TOPS는 1초에 40조 번이에요.</p>
+            <p>제조사 표에는 'up to', INT8 기준 최댓값으로 적혀요.</p>
+            <p>데스크톱 코어 울트라 200S NPU는 13 TOPS로 40 아래예요.</p>
+            <p><span class="hl">숫자가 크다고 로컬 LLM이 그만큼 빨라지진 않아요</span></p>
+          </div>
+        </figcaption>
+      </figure>
+      <figure class="post-photo">
+        <img src="../assets/posts/ai-pc-40-tops-memory-bandwidth/img3.jpg" alt="토큰 생성은 램 대역폭 — 초당 토큰 상한 ≈ 램 대역폭 ÷ 모델 파일 크기" width="1200" height="1200" loading="lazy">
+        <figcaption>
+          <p class="photo-point">토큰 생성은 램 대역폭이에요</p>
+          <div class="photo-copy">
+            <p>답을 한 토큰씩 만들 때마다 모델 가중치를 끝까지 한 번씩 다 읽어요.</p>
+            <p>그래서 초당 토큰 상한이 램 대역폭 ÷ 모델 크기로 정해져요.</p>
+            <p>질문을 읽는 프롬프트 처리는 반대로 계산이 병목이에요.</p>
+            <p><span class="hl">토큰 하나마다 모델을 한 번씩 다 읽어요</span></p>
+          </div>
+        </figcaption>
+      </figure>
+      <figure class="post-photo">
+        <img src="../assets/posts/ai-pc-40-tops-memory-bandwidth/img4.jpg" alt="칩별 NPU와 램 대역폭 비교 — Snapdragon X Elite 45 TOPS 135 GB/s, Ryzen AI Max+ 395 50 TOPS 256 GB/s 등" width="1200" height="1200" loading="lazy">
+        <figcaption>
+          <p class="photo-point">NPU가 같아도 대역폭이 달라요</p>
+          <div class="photo-copy">
+            <p>라이젠 AI 9 HX 370과 AI Max+ 395는 둘 다 NPU 50 TOPS예요.</p>
+            <p>그런데 램 대역폭은 128 GB/s와 256 GB/s로 두 배 차이예요.</p>
+            <p>스냅드래곤 X2 Elite Extreme은 80 TOPS에 228 GB/s예요.</p>
+            <p><span class="hl">NPU 숫자가 같아도 대역폭이 다르면 속도도 달라요</span></p>
+          </div>
+        </figcaption>
+      </figure>
+      <figure class="post-photo">
+        <img src="../assets/posts/ai-pc-40-tops-memory-bandwidth/img5.jpg" alt="Llama 3.1 8B Q4_K_M 4.9GB 기준 대역폭별 이론 상한 — 120 GB/s면 약 24토큰/초, 256 GB/s면 약 52토큰/초" width="1200" height="1200" loading="lazy">
+        <figcaption>
+          <p class="photo-point">8B 모델 기준 이론 상한</p>
+          <div class="photo-copy">
+            <p>Ollama의 llama3.1 8b는 Q4_K_M 버전이 4.9GB예요.</p>
+            <p>120 GB/s면 이론상 약 24토큰/초, 256 GB/s면 약 52토큰/초예요.</p>
+            <p>실제 측정 속도는 이 천장보다 낮게 나와요.</p>
+            <p><span class="hl">같은 모델도 램 대역폭만큼 빨라져요</span></p>
+          </div>
+        </figcaption>
+      </figure>
+      <figure class="post-photo">
+        <img src="../assets/posts/ai-pc-40-tops-memory-bandwidth/img6.jpg" alt="살 때 볼 세 가지 — NPU 40 TOPS, 램 16GB·32GB, 램 대역폭, 그리고 Ollama 하드웨어 지원 문서에 NPU는 없음" width="1200" height="1200" loading="lazy">
+        <figcaption>
+          <p class="photo-point">살 때는 세 가지를 봐요</p>
+          <div class="photo-copy">
+            <p>윈도우 AI 기능을 쓸 거면 NPU 40 TOPS를 확인해요.</p>
+            <p>로컬 LLM을 돌릴 거면 램 16GB 이상, 32GB면 더 편해요.</p>
+            <p>Ollama 하드웨어 문서에는 NPU가 없고 NVIDIA·AMD·애플 GPU와 Vulkan만 있어요.</p>
+            <p><span class="hl">TOPS보다 램 대역폭·용량을 같이 봐요</span></p>
+          </div>
+        </figcaption>
+      </figure>
+
+      <section class="post-summary" aria-label="한눈에 정리">
+        <h2>한눈에 정리</h2>
+        <ul class="summary-list">
+          <li><strong>Copilot+ PC 기준</strong> — NPU 40+ TOPS · 램 16GB DDR5/LPDDR5 · SSD 256GB</li>
+          <li><strong>TOPS</strong> — 1초에 1조 번 연산. 제조사 표는 '최대·INT8' 기준</li>
+          <li><strong>로컬 LLM 병목</strong> — 토큰 생성 속도는 램 대역폭 ÷ 모델 파일 크기</li>
+          <li><strong>예</strong> — Llama 3.1 8B Q4(4.9GB), 120 GB/s면 이론 상한 약 24토큰/초</li>
+        </ul>
+      </section>
+
+      <section class="post-summary" aria-label="솔직 체크">
+        <h2>솔직 체크</h2>
+        <div class="honest-box">
+          <p class="honest-title"><strong>솔직 체크</strong></p>
+          <ul class="honest-list">
+            <li>TOPS는 각사가 '최대·INT8' 기준으로 적은 값이라 칩끼리 그대로 비교하기는 어려워요. 애플 M4의 38 TOPS는 Neural Engine 값이고, 윈도우 Copilot+ PC 기준(40 TOPS)과는 잣대가 달라요.</li>
+            <li>램 대역폭도 이론값이에요. 실제 토큰 속도는 프로그램(백엔드)·양자화·대화 길이에 따라 천장보다 낮게 나와요.</li>
+            <li>16GB Copilot+ PC에도 8B Q4(4.9GB) 모델은 들어가요. 다만 OS·브라우저와 메모리를 같이 써서 큰 모델까지 쓰려면 32GB가 편해요.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="post-buy" aria-label="이 글 다음에">
+        <p class="buy-eyebrow">이 글 다음에</p>
+        <p class="post-deadline">로컬 LLM 돌릴 미니PC·자동화가 궁금하면</p>
+        <p class="post-nocoupon">1편 인텔 N150 vs N100 미니PC — 스펙 차이는 두 줄, 체감은 거의 없어요.<br>2편 Make vs Zapier vs n8n — 자동화 툴은 과금 단위부터 달라요.</p>
+        <a class="buy-cta" href="./n150-vs-n100-minipc.html">인텔 N150 vs N100 미니PC 1편 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></a>
+        <a class="buy-cta" href="./make-vs-zapier-vs-n8n.html" style="margin-top:10px;">Make vs Zapier vs n8n 2편 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></a>
+        <p class="buy-note">네이버 블로그 1편: <a href="https://blog.naver.com/soonjincompany/224538999996" target="_blank" rel="noopener">인텔 N150 vs N100 미니PC, 지금 사면 뭐가 다를까</a> · 2편: <a href="https://blog.naver.com/soonjincompany/224539678796" target="_blank" rel="noopener">Make vs Zapier vs n8n, 1인 사업자 자동화 어디부터 시작할까</a></p>
+      </section>
+
+      <ul class="post-tags" aria-label="태그">
+        <li>#AIPC</li>
+        <li>#40TOPS</li>
+        <li>#TOPS</li>
+        <li>#로컬LLM</li>
+        <li>#LLM</li>
+        <li>#램대역폭</li>
+        <li>#메모리대역폭</li>
+        <li>#코파일럿PC</li>
+        <li>#NPU</li>
+        <li>#온디바이스AI</li>
+        <li>#로컬AI</li>
+        <li>#Ollama</li>
+        <li>#llamacpp</li>
+        <li>#미니PC</li>
+        <li>#PCITAI</li>
+      </ul>
+    </article>
+
+    <aside class="more-posts" aria-label="다른 추천 글">
+      <h2>다른 추천 글</h2>
+      <div class="more-grid">
+        <a class="more-card" href="./make-vs-zapier-vs-n8n.html">
+          <span class="more-thumb"><img src="../assets/posts/make-vs-zapier-vs-n8n/img1.jpg" alt="" width="1200" height="1200" loading="lazy"></span>
+          <span class="more-text">
+            <span class="more-cat">PC·IT·AI</span>
+            <span class="more-title">Make vs Zapier vs n8n, 1인 사업자 자동화 어디부터 시작할까</span>
+            <span class="more-point">Zapier task · Make credit · n8n execution, 세는 단위가 달라요</span>
+          </span>
+        </a>
+        <a class="more-card" href="./n150-vs-n100-minipc.html">
+          <span class="more-thumb"><img src="../assets/posts/n150-vs-n100-minipc/img1.jpg" alt="" width="1200" height="1200" loading="lazy"></span>
+          <span class="more-text">
+            <span class="more-cat">PC·IT·AI</span>
+            <span class="more-title">인텔 N150 vs N100 미니PC, 지금 사면 뭐가 다를까</span>
+            <span class="more-point">스펙 차이는 두 줄, 체감은 거의 없어요 — 574,410원</span>
+          </span>
+        </a>
+        <a class="more-card" href="./thinkpad-e14-gen7.html">
+          <span class="more-thumb"><img src="../assets/posts/thinkpad-e14-gen7/img1.jpg" alt="" width="1200" height="1200" loading="lazy"></span>
+          <span class="more-text">
+            <span class="more-cat">디지털</span>
+            <span class="more-title">레노버 ThinkPad E14 Gen 7 (AMD)</span>
+            <span class="more-point">Ryzen 5 216 · 8GB DDR5 · 256GB SSD — 40% 1,141,977원</span>
+          </span>
+        </a>
+        <a class="more-card" href="./ipad-air-5-refurb.html">
+          <span class="more-thumb"><img src="../assets/posts/ipad-air-5-refurb/img1.jpg" alt="" width="1200" height="1200" loading="lazy"></span>
+          <span class="more-text">
+            <span class="more-cat">디지털</span>
+            <span class="more-title">아이패드 에어 5세대 M1 리퍼</span>
+            <span class="more-point">A+급 64GB · 18가지 점검 · 3인 교차 검수 — 40% 659,000원</span>
+          </span>
+        </a>
+        <a class="more-card" href="./marshall-acton-iii.html">
+          <span class="more-thumb"><img src="../assets/posts/marshall-acton-iii/img1.jpg" alt="" width="1200" height="1200" loading="lazy"></span>
+          <span class="more-text">
+            <span class="more-cat">디지털</span>
+            <span class="more-title">마샬 액튼 III 블루투스 홈 스피커</span>
+            <span class="more-point">우퍼 30W + 트위터 15W×2 · Bluetooth 5.2 — 24% 349,000원</span>
+          </span>
+        </a>
+        <a class="more-card" href="./heated-humidifier-citric-acid.html">
+          <span class="more-thumb"><img src="../assets/posts/heated-humidifier-citric-acid/img1.jpg" alt="" width="1200" height="1200" loading="lazy"></span>
+          <span class="more-text">
+            <span class="more-cat">계절가전</span>
+            <span class="more-title">가열식 가습기 구연산 세척법, 락스랑 섞지 마세요</span>
+            <span class="more-point">구연산 30g · 1시간 30분 · 락스랑 섞으면 염소가스</span>
+          </span>
+        </a>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-note">수치는 2027년 1월 2일 각사 공식 스펙·문서 확인값이에요. TOPS·대역폭 표시는 제조사 기준이라 실제 성능과 다를 수 있어요.</p>
+      <div class="footer-bottom">
+        <span>쑨의 리빙픽 — 리뷰 수천 건 훑어서 진짜 괜찮은 리빙·가전 할인만 골라 담아요.</span>
+        <span class="footer-updated">오늘 업데이트 · 2027.01.02</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
